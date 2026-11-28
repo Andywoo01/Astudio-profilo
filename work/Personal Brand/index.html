@@ -54,6 +54,8 @@
         .brand-logo-frame { display: grid; width: 100%; min-height: 430px; place-items: center; background: var(--paper); }
         .brand-logo-frame img { width: min(82%, 520px); height: auto; }
         .brand-section { padding-block: clamp(72px, 9vw, 120px); }
+        .brand-section--typography { padding-top: clamp(28px, 4vw, 48px); }
+        .brand-section--typography .brand-section-heading { margin-bottom: 24px; }
         .brand-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: clamp(32px, 5vw, 62px); }
         .brand-section-title { max-width: 620px; margin: 0; font-family: Roboto, sans-serif; font-size: clamp(38px, 6vw, 68px); font-weight: 400; letter-spacing: -.055em; line-height: 1.03; }
         .brand-section-intro { max-width: 390px; margin: 0 0 4px; color: var(--muted); font-size: 14px; }
@@ -81,6 +83,10 @@
         .brand-logo-variation { display: grid; min-width: 0; margin: 0; align-content: center; justify-items: center; gap: 12px; }
         .brand-logo-variation img { width: 100%; max-width: 400px; height: auto; }
         .brand-logo-variation figcaption { color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+        .brand-typography-grid { grid-template-columns: repeat(2, minmax(160px, 400px)); justify-content: center; }
+        .brand-typography-element { min-height: 0; }
+        .brand-typography-element .brand-element-content { min-height: 0; padding: 18px; }
+        .brand-typography-grid .brand-logo-variation img { width: 100%; max-width: 400px; height: 170px; object-fit: contain; }
         .brand-contact-grid { display: grid; grid-template-columns: 1fr; justify-items: center; gap: 32px; }
         .brand-contact-copy .brand-kicker { margin-bottom: 12px; color: var(--muted); }
         .brand-contact-copy { text-align: center; }
@@ -163,6 +169,7 @@
             .brand-element { min-height: 250px; }
             .brand-element-content { min-height: 196px; }
             .brand-logo-grid { grid-template-columns: 1fr; }
+            .brand-typography-grid { grid-template-columns: 1fr; }
             .brand-process-card span { margin-bottom: 18px; }
             .brand-sitemap-entry { max-width: 220px; }
             .brand-sitemap-grid { grid-template-columns: 1fr; }
@@ -260,7 +267,28 @@
                 </div>
             </div>
         </section>
-<h2>Typography</h2>
+        <section class="brand-section brand-section--typography" aria-labelledby="typography-heading">
+            <div class="brand-container">
+                <div class="brand-section-heading">
+                    <h2 class="brand-section-title" id="typography-heading">Typography</h2>
+                </div>
+                <article class="brand-element brand-typography-element">
+                    <p class="brand-element-label">Open Sans specimens</p>
+                    <div class="brand-element-content">
+                        <div class="brand-logo-grid brand-typography-grid">
+                            <figure class="brand-logo-variation">
+                                <img src="typoegraphy/OpenSans%20Light_1.png" alt="Open Sans Light typography specimen">
+                                <figcaption>Open Sans Light</figcaption>
+                            </figure>
+                            <figure class="brand-logo-variation">
+                                <img src="typoegraphy/OpenSans%20Bold%20_2.png" alt="Open Sans Bold typography specimen">
+                                <figcaption>Open Sans Bold</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
         <section class="brand-section brand-sitemap" aria-labelledby="sitemap-heading">
             <div class="brand-container">
                 <div class="brand-section-heading brand-sitemap-heading">
