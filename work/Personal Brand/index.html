@@ -15,7 +15,7 @@
     <link rel="stylesheet" type="text/css" href="../../css/portifilo.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&family=Roboto+Condensed:wght@200;700&display=swap" rel="stylesheet">
     <script src="../../javascript/astudio.js" defer></script>
     <style>
         :root {
@@ -56,7 +56,6 @@
         .brand-section { padding-block: clamp(72px, 9vw, 120px); }
         .brand-section--typography { padding-top: clamp(28px, 4vw, 48px); }
         .brand-section--typography .brand-section-heading { margin-bottom: 24px; }
-        .brand-section--typography .brand-section-title { max-width: none; font-family: "Open Sans", sans-serif; font-size: 10px; font-weight: 700; letter-spacing: .12em; line-height: 1.5; text-transform: uppercase; }
         .brand-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: clamp(32px, 5vw, 62px); }
         .brand-section-title { max-width: 620px; margin: 0; font-family: Roboto, sans-serif; font-size: clamp(38px, 6vw, 68px); font-weight: 400; letter-spacing: -.055em; line-height: 1.03; }
         .brand-section-intro { max-width: 390px; margin: 0 0 4px; color: var(--muted); font-size: 14px; }
@@ -88,6 +87,16 @@
         .brand-typography-element { min-height: 0; }
         .brand-typography-element .brand-element-content { min-height: 0; padding: 18px; }
         .brand-typography-grid .brand-logo-variation img { width: 100%; max-width: 400px; height: 170px; object-fit: contain; }
+        .brand-condensed-specimen { display: grid; width: 100%; max-width: 400px; min-height: 170px; align-content: center; font-family: "Roboto Condensed", sans-serif; font-size: clamp(18px, 2vw, 24px); font-weight: 200; line-height: 1.35; letter-spacing: .04em; text-align: center; }
+        .brand-condensed-specimen strong { margin-bottom: 8px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: none; }
+        .brand-condensed-specimen small { display: block; margin-top: 8px; font-size: 12px; letter-spacing: .08em; text-transform: none; }
+        .brand-type-specimen { display: grid; width: 100%; max-width: 400px; min-height: 170px; align-content: center; font-family: "Roboto", sans-serif; font-size: clamp(18px, 2vw, 24px); line-height: 1.35; letter-spacing: .04em; text-align: center; }
+        .brand-type-specimen strong { margin-bottom: 8px; font-size: 12px; letter-spacing: .08em; }
+        .brand-type-specimen small { display: block; margin-top: 8px; font-size: 12px; letter-spacing: .08em; }
+        .brand-type-specimen--open-sans { font-family: "Open Sans", sans-serif; }
+        .brand-type-specimen--open-sans-bold { transform: translateX(12px); }
+        .brand-type-specimen--light { font-weight: 300; }
+        .brand-type-specimen--bold { font-weight: 700; }
         .brand-contact-grid { display: grid; grid-template-columns: 1fr; justify-items: center; gap: 32px; }
         .brand-contact-copy .brand-kicker { margin-bottom: 12px; color: var(--muted); }
         .brand-contact-copy { text-align: center; }
@@ -278,13 +287,32 @@
                     <div class="brand-element-content">
                         <div class="brand-logo-grid brand-typography-grid">
                             <figure class="brand-logo-variation">
-                                <img src="typoegraphy/OpenSans%20Light_1.png" alt="Open Sans Light typography specimen">
+                                <div class="brand-condensed-specimen" aria-label="Roboto Condensed ExtraLight typography specimen">
+                                    <strong>Roboto Condensed ExtraLight</strong>
+                                    <span>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>123456789 !@#$%^&amp;_()</span>
+                                    <small>12 PX · ExtraLight</small>
+                                </div>
                             </figure>
                             <figure class="brand-logo-variation">
-                                <img src="typoegraphy/Roberto%20Bold%20abcdefghijklmnopqurstuvwxyz%20123456789%20!%40%23%24%25%25%5E%26.png" alt="Roboto Bold typography specimen">
+                                <div class="brand-type-specimen brand-type-specimen--open-sans brand-type-specimen--light" aria-label="Open Sans Light typography specimen">
+                                    <strong>Open Sans Light</strong>
+                                    <span>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>123456789 !@#$%^&amp;_()</span>
+                                    <small>12 PX · Light</small>
+                                </div>
                             </figure>
                             <figure class="brand-logo-variation">
-                                <img src="typoegraphy/OpenSans%20bold%20abcdefghijklmenopqustuzwxyz%20123456789%20!%40%23%24%25%5E%26_().png" alt="Open Sans Bold typography specimen">
+                                <div class="brand-type-specimen brand-type-specimen--bold" aria-label="Roboto Bold typography specimen">
+                                    <strong>Roboto Bold</strong>
+                                    <span>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>123456789 !@#$%^&amp;_()</span>
+                                    <small>12 PX · Bold</small>
+                                </div>
+                            </figure>
+                            <figure class="brand-logo-variation">
+                                <div class="brand-type-specimen brand-type-specimen--open-sans brand-type-specimen--open-sans-bold brand-type-specimen--bold" aria-label="Open Sans Bold typography specimen">
+                                    <strong>Open Sans Bold</strong>
+                                    <span>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>123456789 !@#$%^&amp;_()</span>
+                                    <small>12 PX · Bold</small>
+                                </div>
                             </figure>
                         </div>
                     </div>

@@ -46,6 +46,7 @@ function watchFiles() {
     watch(['tutorials/**/*'], browserSync.reload);
     watch(['*.html'], browserSync.reload);
     
+    
 }
 
 exports.minify = minifyJs;
