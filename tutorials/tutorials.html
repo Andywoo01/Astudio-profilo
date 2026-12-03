@@ -43,7 +43,7 @@
     }
     img { display: block; max-width: 100%; }
     a { color: inherit; text-decoration: none; }
-    a:hover, a:focus-visible { text-decoration: none; }
+    a:focus-visible { text-decoration: none; }
     a:focus-visible, button:focus-visible {
       outline: 2px solid var(--ink);
       outline-offset: 4px;
@@ -81,7 +81,6 @@
     .wordmark img { width: 136px; height: auto; }
     .site-nav { display: flex; align-items: center; gap: clamp(16px, 2.3vw, 32px); }
     .site-nav a { font-size: 12px; font-weight: 600; text-decoration: none; }
-    .site-nav a:hover { opacity: 0.65; }
     .nav-social { display: flex; align-items: center; gap: clamp(16px, 2.3vw, 32px); }
     .nav-social a { white-space: nowrap; }
     .menu-toggle {
@@ -148,7 +147,6 @@
       background: var(--soft);
       transition: background 180ms ease, color 180ms ease;
     }
-    .tutorial-card:hover .tutorial-visual { background: var(--ink); color: var(--paper); }
     .tutorial-number {
       padding: 24px;
       font-family: Roboto, sans-serif;
@@ -185,13 +183,11 @@
       text-decoration: none;
       transition: background 160ms ease, color 160ms ease;
     }
-    .button:hover { background: var(--paper); color: var(--ink); }
 
     .site-footer { padding-block: 36px 26px; border-top: 1px solid var(--line); }
     .footer-inner { display: grid; justify-items: center; gap: 20px; text-align: center; }
     .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; }
     .footer-links a { font-size: 11px; font-weight: 600; text-decoration: none; }
-    .footer-links a:hover { opacity: 0.65; }
     .copyright { margin-bottom: 0; color: var(--muted); font-size: 10px; }
 
     @media (max-width: 760px) {

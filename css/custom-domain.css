@@ -103,10 +103,6 @@ nav a {
     border-radius: 8px;
 }
 
-nav a:hover {
-    background: rgba(11, 105, 255, 0.06);
-}
-
 .hero {
     padding: 28px 0;
     border-bottom: 1px solid #f0f2f5;
@@ -192,7 +188,6 @@ html.css-tutorial-page .step h2 {
     text-align: center;
 }
 
-.back:hover,
 .back:focus-visible {
     background: #222;
 }
@@ -204,6 +199,7 @@ footer.footer-links {
     color: var(--muted);
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 12px;
     align-items: center;
 }
@@ -213,12 +209,11 @@ footer.footer-links a {
     text-decoration: none;
 }
 
-footer.footer-links a:hover {
-    color: #111;
-}
-
 footer.footer-links p {
-    margin: 0 0 0 auto;
+    flex-basis: 100%;
+    width: 100%;
+    margin: 8px 0 0;
+    text-align: center;
 }
 
 @media (max-width: 767px) {
@@ -271,11 +266,14 @@ footer.footer-links p {
     }
 
     footer.footer-links {
-        align-items: flex-start;
-        flex-direction: column;
+        align-items: center;
+        flex-direction: row;
+        justify-content: center;
+        text-align: center;
     }
 
     footer.footer-links p {
-        margin: 0;
+        margin: 8px 0 0;
+        text-align: center;
     }
 }
