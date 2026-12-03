@@ -118,6 +118,15 @@
         .brand-process-card span { display: block; margin-bottom: 30px; color: var(--muted); font-size: 11px; }
         .brand-process-card h3 { margin: 0 0 9px; font-family: Roboto, sans-serif; font-size: 20px; font-weight: 500; }
         .brand-process-card p { max-width: 250px; margin: 0; color: var(--muted); font-size: 13px; }
+        .brand-related-grid { display: grid; grid-template-columns: minmax(0, 420px); }
+        .brand-related-card { min-width: 0; }
+        .brand-related-card a { display: block; text-decoration: none; }
+        .brand-related-image { overflow: hidden; aspect-ratio: 16 / 9; background: var(--soft); }
+        .brand-related-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 350ms ease; }
+        .brand-related-card a:hover .brand-related-image img { transform: scale(1.03); }
+        .brand-related-meta { margin: 18px 0 8px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+        .brand-related-title { margin: 0 0 8px; font-family: Roboto, sans-serif; font-size: clamp(24px, 3vw, 32px); font-weight: 500; letter-spacing: -.045em; line-height: 1.15; }
+        .brand-related-description { margin: 0; color: var(--muted); font-size: 13px; }
         .brand-sitemap { border-top: 1px solid var(--line); background: #f8f8f6; }
         .brand-sitemap-heading { justify-content: center; margin-bottom: clamp(42px, 6vw, 72px); text-align: center; }
         .brand-sitemap-heading .brand-kicker { margin-bottom: 12px; color: var(--muted); }
@@ -349,6 +358,28 @@
             </div>
         </section>
 
+        <section class="brand-section" aria-labelledby="related-heading">
+            <div class="brand-container">
+                <div class="brand-section-heading">
+                    <div>
+                        <p class="brand-kicker">More of my work</p>
+                        <h2 class="brand-section-title" id="related-heading">Related articles</h2>
+                    </div>
+                </div>
+                <div class="brand-related-grid">
+                    <article class="brand-related-card">
+                        <a href="../../index.html#work">
+                            <div class="brand-related-image">
+                                <img src="logo/Primary%20lockup%20specimen.png" alt="Andy Woo personal brand logo" loading="lazy">
+                            </div>
+                            <p class="brand-related-meta">Identity · UI/UX · Frontend</p>
+                            <h3 class="brand-related-title">Personal Brand</h3>
+                            <p class="brand-related-description">Explore the visual identity and digital experience behind my personal brand.</p>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="brand-footer">
         <div class="brand-container brand-footer-inner">
