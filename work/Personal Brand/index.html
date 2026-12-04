@@ -118,11 +118,12 @@
         .brand-process-card span { display: block; margin-bottom: 30px; color: var(--muted); font-size: 11px; }
         .brand-process-card h3 { margin: 0 0 9px; font-family: Roboto, sans-serif; font-size: 20px; font-weight: 500; }
         .brand-process-card p { max-width: 250px; margin: 0; color: var(--muted); font-size: 13px; }
-        .brand-related-grid { display: grid; grid-template-columns: minmax(0, 420px); }
+        .brand-related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
         .brand-related-card { min-width: 0; }
         .brand-related-card a { display: block; text-decoration: none; }
         .brand-related-image { overflow: hidden; aspect-ratio: 16 / 9; background: var(--soft); }
         .brand-related-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 350ms ease; }
+        .brand-image-placeholder { display: grid; place-items: center; border: 1px dashed var(--line); color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
         .brand-related-card a:hover .brand-related-image img { transform: scale(1.03); }
         .brand-related-meta { margin: 18px 0 8px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
         .brand-related-title { margin: 0 0 8px; font-family: Roboto, sans-serif; font-size: clamp(24px, 3vw, 32px); font-weight: 500; letter-spacing: -.045em; line-height: 1.15; }
@@ -175,6 +176,7 @@
             .brand-process-card + .brand-process-card { padding-left: 16px; }
             .brand-process-card:nth-child(3) { border-top: 1px solid var(--line); border-left: 0; }
             .brand-process-card:nth-child(4) { border-top: 1px solid var(--line); }
+            .brand-related-grid { grid-template-columns: 1fr; }
             .brand-sitemap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 38px; }
             .brand-sitemap-column:not(:last-child) .brand-sitemap-children::before { display: none; }
         }
@@ -375,6 +377,26 @@
                             <p class="brand-related-meta">Identity · UI/UX · Frontend</p>
                             <h3 class="brand-related-title">Personal Brand</h3>
                             <p class="brand-related-description">Explore the visual identity and digital experience behind my personal brand.</p>
+                        </a>
+                    </article>
+                    <article class="brand-related-card">
+                        <a href="#work">
+                            <div class="brand-related-image brand-image-placeholder">
+                                <span>Image Placeholder 1</span>
+                            </div>
+                            <p class="brand-related-meta">Project · Category</p>
+                            <h3 class="brand-related-title">Placeholder Project 1</h3>
+                            <p class="brand-related-description">Add a short project description here.</p>
+                        </a>
+                    </article>
+                    <article class="brand-related-card">
+                        <a href="#work">
+                            <div class="brand-related-image brand-image-placeholder">
+                                <span>Image Placeholder 2</span>
+                            </div>
+                            <p class="brand-related-meta">Project · Category</p>
+                            <h3 class="brand-related-title">Placeholder Project 2</h3>
+                            <p class="brand-related-description">Add a short project description here.</p>
                         </a>
                     </article>
                 </div>
