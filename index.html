@@ -142,8 +142,19 @@
     .section-intro { max-width: 390px; margin-bottom: 4px; color: var(--muted); font-size: 14px; }
     .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 3vw, 36px); }
     .project-card { min-width: 0; }
+    .project-card > a { display: block; text-decoration: none; }
     .project-visual { position: relative; display: grid; min-height: clamp(260px, 38vw, 460px); overflow: hidden; place-items: center; background: var(--soft); color: var(--ink); }
-    .project-visual img { width: 100%; height: 100%; max-height: 460px; object-fit: cover; transition: transform 450ms ease; }
+    .project-visual::before {
+      position: absolute;
+      width: clamp(180px, 24vw, 300px);
+      aspect-ratio: 1;
+      border-radius: 48% 52% 58% 42% / 44% 42% 58% 56%;
+      background: rgb(255 255 255 / 66%);
+      filter: blur(24px);
+      content: "";
+      opacity: 0.85;
+    }
+    .project-visual img { position: relative; z-index: 1; width: 100%; height: 100%; max-height: 460px; object-fit: cover; }
     .project-visual--identity { background: var(--paper); color: var(--ink); }
     .project-visual--identity img { width: min(72%, 360px); height: auto; max-height: none; object-fit: contain; }
     .identity-mark { padding: 24px; font-family: Roboto, sans-serif; font-size: clamp(46px, 8vw, 98px); font-weight: 700; letter-spacing: -0.09em; line-height: 0.85; text-align: center; }
@@ -151,6 +162,7 @@
     .project-info { display: flex; align-items: start; justify-content: space-between; gap: 18px; padding-top: 17px; }
     .project-type { margin: 0 0 5px; color: var(--muted); font-size: 10px; }
     .project-title { margin-bottom: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 500; line-height: 1.2; }
+    .project-description { max-width: 480px; margin: 8px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
     .process-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
     .process-card { padding: 23px 20px 10px 0; }
     .process-card + .process-card { padding-left: 20px; border-left: 1px solid var(--line); }
@@ -259,20 +271,31 @@
         </div>
         <div class="project-grid">
           <article class="project-card">
-            <a href="Astudio%20profilo/work/Ramen/ramen.html" aria-label="Explore the Ramen UX case study">
-              <div class="project-visual"><img src="Astudio%20profilo/work/Ramen/RAMEN.jpg" alt="Ramen restaurant brand and website concept" loading="lazy"></div>
+            <a href="work/Ramen/ramen.html?v=20260520" aria-label="Explore the Ramen UX case study">
+              <div class="project-visual">
+              </div>
+              <div class="project-info">
+                <div>
+                  <p class="project-type">UX research · Web design</p>
+                  <h3 class="project-title">Ramen</h3>
+                  <p class="project-description">A restaurant experience shaped by research, ordering flows, visual identity, and a clear digital journey.</p>
+                </div>
+              </div>
             </a>
-            <div class="project-info">
-              <div><p class="project-type">UX research · Web design</p><h3 class="project-title">Ramen</h3></div>
-            </div>
           </article>
           <article class="project-card">
             <a href="work/Personal%20Brand/index.html" aria-label="Explore the Personal Brand project">
-              <div class="project-visual project-visual--identity"><img src="logo/Andy%20ui%20ux%20Logo.png" alt="Andy UI UX Design personal brand logo" loading="lazy"></div>
+              <div class="project-visual project-visual--identity">
+                <img src="logo/Andy%20ui%20ux%20Logo.png" alt="Andy UI UX Design personal brand logo" loading="lazy">
+              </div>
+              <div class="project-info">
+                <div>
+                  <p class="project-type">Identity · UI/UX · Frontend</p>
+                  <h3 class="project-title">Personal Brand</h3>
+                  <p class="project-description">A personal portfolio system that brings together visual identity, project storytelling, and frontend craft.</p>
+                </div>
+              </div>
             </a>
-            <div class="project-info">
-              <div><p class="project-type">Identity · UI/UX · Frontend</p><h3 class="project-title">Personal Brand</h3></div>
-            </div>
           </article>
         </div>
       </div>
