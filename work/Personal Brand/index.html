@@ -136,6 +136,9 @@
         .brand-sitemap-heading { justify-content: center; margin-bottom: clamp(42px, 6vw, 72px); text-align: center; }
         .brand-sitemap-heading .brand-kicker { margin-bottom: 12px; color: var(--muted); }
         .brand-wireframe-heading { width: min(100% - (var(--gutter) * 2), var(--content)); margin-inline: auto; text-align: center; }
+        .brand-wireframe { border-top: 1px solid var(--line); background: var(--paper); }
+        .brand-wireframe-heading { margin: 0 0 clamp(32px, 5vw, 62px); }
+        .brand-wireframe-image { display: block; width: 100%; max-width: 480px; height: auto; margin-inline: auto; }
         .brand-sitemap-image { display: block; width: 100%; height: auto; margin-inline: auto; }
         .brand-sitemap-map { width: 100%; }
         .brand-sitemap-entry { display: grid; max-width: 260px; min-height: 80px; margin: 0 auto 68px; place-items: center; border: 1px solid #1b1b1b; background: var(--paper); text-align: center; }
@@ -343,7 +346,12 @@
                 <img class="brand-sitemap-image" src="site_map2.png" alt="Personal brand website sitemap">
             </div>
         </section>
-       <h2 class="brand-wireframe-heading">Wireframe</h2>
+        <section class="brand-section brand-wireframe" aria-labelledby="wireframe-heading">
+            <div class="brand-container">
+                <h2 class="brand-wireframe-heading" id="wireframe-heading">Wireframe</h2>
+                <img class="brand-wireframe-image" src="wireframe/Hand-Drawn%20Portfolio%20Wireframe%20Sketch_02.png" alt="Hand-drawn portfolio wireframe sketch">
+            </div>
+        </section>
         <section class="brand-section brand-contact" id="contact" aria-labelledby="contact-heading">
             <div class="brand-container brand-contact-grid">
                 <div class="brand-contact-copy">
