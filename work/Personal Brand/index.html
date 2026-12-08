@@ -139,6 +139,10 @@
         .brand-wireframe { border-top: 1px solid var(--line); background: var(--paper); }
         .brand-wireframe-heading { margin: 0 0 clamp(32px, 5vw, 62px); }
         .brand-wireframe-image { display: block; width: 100%; max-width: 480px; height: auto; margin-inline: auto; }
+        .brand-wireframe-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 36px); align-items: start; }
+        .brand-wireframe-card { min-width: 0; }
+        .brand-wireframe-card .brand-wireframe-image { width: 100%; max-width: none; }
+        .brand-wireframe-card h3 { margin: 18px 0 0; font-family: Roboto, sans-serif; font-size: clamp(16px, 2vw, 20px); font-weight: 500; line-height: 1.35; text-align: center; }
         .brand-sitemap-image { display: block; width: 100%; height: auto; margin-inline: auto; }
         .brand-sitemap-map { width: 100%; }
         .brand-sitemap-entry { display: grid; max-width: 260px; min-height: 80px; margin: 0 auto 68px; place-items: center; border: 1px solid #1b1b1b; background: var(--paper); text-align: center; }
@@ -183,6 +187,7 @@
             .brand-process-card:nth-child(3) { border-top: 1px solid var(--line); border-left: 0; }
             .brand-process-card:nth-child(4) { border-top: 1px solid var(--line); }
             .brand-related-grid { grid-template-columns: 1fr; }
+            .brand-wireframe-grid { grid-template-columns: 1fr; gap: 42px; }
             .brand-sitemap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 38px; }
             .brand-sitemap-column:not(:last-child) .brand-sitemap-children::before { display: none; }
         }
@@ -349,7 +354,20 @@
         <section class="brand-section brand-wireframe" aria-labelledby="wireframe-heading">
             <div class="brand-container">
                 <h2 class="brand-wireframe-heading" id="wireframe-heading">Wireframe</h2>
-                <img class="brand-wireframe-image" src="wireframe/Hand-Drawn%20Portfolio%20Wireframe%20Sketch_02.png" alt="Hand-drawn portfolio wireframe sketch">
+                <div class="brand-wireframe-grid">
+                    <article class="brand-wireframe-card">
+                        <img class="brand-wireframe-image" src="wireframe/Hand-Drawn%20UI%20Wireframe%20Mockup.png" alt="Hand-drawn UI wireframe mockup">
+                        <h3>Hand-Drawn UI Wireframe Mockup</h3>
+                    </article>
+                    <article class="brand-wireframe-card">
+                        <img class="brand-wireframe-image" src="wireframe/Monochrome%20Mobile%20UI%20Wireframe%20Sketch.png" alt="Monochrome mobile UI wireframe sketch">
+                        <h3>Monochrome Mobile UI Wireframe Sketch</h3>
+                    </article>
+                    <article class="brand-wireframe-card">
+                        <img class="brand-wireframe-image" src="wireframe/Hand-Drawn%20Portfolio%20Wireframe%20Sketch_02.png" alt="Hand-drawn portfolio wireframe sketch">
+                        <h3>Hand-Drawn Portfolio Wireframe Sketch</h3>
+                    </article>
+                </div>
             </div>
         </section>
         <section class="brand-section brand-contact" id="contact" aria-labelledby="contact-heading">
