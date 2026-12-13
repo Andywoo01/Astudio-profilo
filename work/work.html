@@ -10,6 +10,7 @@
     <meta name="description" content="Selected UI/UX and web design projects by Andy, including process notes and visual explorations.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>|Andyuiuxdesign|Work</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="../logo/Andy-uiux-favicon-32.png">
     <link rel="stylesheet" type="text/css" href="../css/portifilo.css">
     <style>
         main {
@@ -31,6 +32,34 @@
             letter-spacing: -0.07em;
             line-height: 0.82;
             text-align: center;
+        }
+        .work-filter-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: clamp(28px, 4vw, 42px);
+        }
+        .work-filter-button {
+            display: inline-flex;
+            min-height: 42px;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 18px;
+            border: 1px solid #111;
+            border-radius: 999px;
+            color: #111;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        .work-filter-button:first-child,
+        .work-filter-button:hover,
+        .work-filter-button:focus-visible {
+            background: #111;
+            color: #fff;
         }
         .work-intro h2 span {
             display: block;
@@ -264,8 +293,14 @@
     <main>
         <section class="work-intro" aria-labelledby="work-heading">
             <h2 id="work-heading">Work</h2>
+            <nav class="work-filter-list" aria-label="Work categories">
+                <a class="work-filter-button" href="#work-projects">UI/UX</a>
+                <a class="work-filter-button" href="#work-projects">Print</a>
+                <a class="work-filter-button" href="Personal Brand/index.html">Branding</a>
+                <a class="work-filter-button" href="#work-projects">Typography</a>
+            </nav>
         </section>
-        <section class="work-card-section" aria-label="Selected work projects">
+        <section class="work-card-section" id="work-projects" aria-label="Selected work projects">
             <div class="work-card-grid">
                 <article class="work-card">
                     <a href="Ramen/ramen.html?v=20260520" aria-label="Explore the Ramen project">
