@@ -11,6 +11,86 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>|Andyuiuxdesign|Work</title>
     <link rel="stylesheet" type="text/css" href="../css/portifilo.css">
+    <style>
+        .work-card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: clamp(18px, 3vw, 36px);
+        }
+        .work-card {
+            min-width: 0;
+        }
+        .work-card > a {
+            display: block;
+            text-decoration: none;
+        }
+        .work-card-visual {
+            position: relative;
+            display: grid;
+            min-height: clamp(260px, 38vw, 460px);
+            overflow: hidden;
+            place-items: center;
+            background: #f5f5f3;
+            transition: background 180ms ease, color 180ms ease;
+        }
+        .work-card-number {
+            padding: 24px;
+            font-family: Roboto, "Open Sans", sans-serif;
+            font-size: clamp(76px, 12vw, 150px);
+            font-weight: 300;
+            letter-spacing: -0.08em;
+            line-height: 0.85;
+        }
+        .work-card-number span {
+            display: block;
+            margin-top: 22px;
+            font-family: "Open Sans", sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.23em;
+            text-align: center;
+        }
+        .work-card-info {
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            gap: 18px;
+            padding-top: 17px;
+        }
+        .work-card-type {
+            margin: 0 0 5px;
+            color: #666;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            line-height: 1.5;
+            text-transform: uppercase;
+        }
+        .work-card-title {
+            margin-bottom: 0;
+            font-family: Roboto, "Open Sans", sans-serif;
+            font-size: clamp(22px, 3vw, 30px);
+            font-weight: 500;
+            line-height: 1.2;
+            letter-spacing: -0.055em;
+        }
+        .work-card-description {
+            max-width: 480px;
+            margin: 8px 0 0;
+            color: #666;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+        @media (max-width: 760px) {
+            .work-card-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .work-card-visual {
+                min-height: 290px;
+            }
+        }
+    </style>
     <script src="../javascript/astudio.js"></script>
 </head>
 <body>
@@ -31,23 +111,74 @@
         </nav>
     </header>
     <main>
-        <section class="section" aria-labelledby="recent-work-heading">
-            <h2 id="recent-work-heading" class="section-heading">Selected work</h2>
-            <div class="carousel-controls" aria-label="Most recent work navigation">
-                <button class="carousel-scroll-button" type="button" aria-label="Scroll recent work left" aria-controls="recent-work-list">←</button>
-                <button class="carousel-scroll-button" type="button" aria-label="Scroll recent work right" aria-controls="recent-work-list">→</button>
-            </div>
-            <div id="recent-work-list" class="work-grid recent-work-grid recent-work-scroll recent-work-carousel" role="region" aria-label="Most recent work projects" tabindex="0">
-                <article class="work-item">
-                    <a href="Ramen/ramen.html?v=20260520">
-                        <h3>Ramen</h3>
-                        <p>A ramen project page for portfolio work, visuals, and design details.</p>
+        <section class="contact-form-section" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Feel free to contact me</h2>
+            <p>I will respond to you no later than two days.</p>
+            <form class="contact-form" action="https://formspree.io/f/mwprbjgp" method="POST">
+                <label>
+                    Firstname:
+                    <input type="text" name="firstname" autocomplete="given-name" required>
+                </label>
+                <label>
+                    Lastname:
+                    <input type="text" name="lastname" autocomplete="family-name" required>
+                </label>
+                <label>
+                    Email:
+                    <input type="email" name="email" autocomplete="email" required>
+                </label>
+                <label>
+                    Message:
+                    <textarea name="message" rows="5" required></textarea>
+                </label>
+                <div class="form-buttons">
+                    <button type="submit">Send</button>
+                </div>
+            </form>
+        </section>
+        <section class="section" aria-label="Selected work projects">
+            <h2 class="section-heading">Work</h2>
+            <div class="work-card-grid">
+                <article class="work-card">
+                    <a href="Ramen/ramen.html?v=20260520" aria-label="Explore the Ramen project">
+                        <div class="work-card-visual">
+                            <div class="work-card-number" aria-hidden="true">01<span>RAMEN</span></div>
+                        </div>
+                        <div class="work-card-info">
+                            <div>
+                                <p class="work-card-type">UI/UX · Case Study</p>
+                                <h3 class="work-card-title">Ramen</h3>
+                                <p class="work-card-description">A ramen project page for portfolio work, visuals, and design details.</p>
+                            </div>
+                        </div>
                     </a>
                 </article>
-                <article class="work-item">
-                    <a href="Personal Brand/index.html">
-                        <h3>Personal Brand</h3>
-                        <p>A portfolio identity focused on UI/UX design, frontend development, and project storytelling.</p>
+                <article class="work-card">
+                    <a href="Personal Brand/index.html" aria-label="Explore the Personal Brand project">
+                        <div class="work-card-visual">
+                            <div class="work-card-number" aria-hidden="true">02<span>BRAND</span></div>
+                        </div>
+                        <div class="work-card-info">
+                            <div>
+                                <p class="work-card-type">Identity · UI/UX · Frontend</p>
+                                <h3 class="work-card-title">Personal Brand</h3>
+                                <p class="work-card-description">A portfolio identity focused on UI/UX design, frontend development, and project storytelling.</p>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card">
+                    <a href="../contct/contact.html" aria-label="Go to the Contact page">
+                        <div class="work-card-visual">
+                            <div class="work-card-number" aria-hidden="true">03<span>CONTACT</span></div>
+                        </div>
+                        <div class="work-card-info">
+                            <div>
+                                <p class="work-card-type">Start a Conversation</p>
+                                <h3 class="work-card-title">Contact</h3>
+                                <p class="work-card-description">Have a project or question? Get in touch about UI/UX design and frontend work.</p>
+                            </div>
+                        </div>
                     </a>
                 </article>
             </div>
