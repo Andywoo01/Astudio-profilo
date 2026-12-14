@@ -35,7 +35,7 @@
             font-family: Roboto, "Open Sans", sans-serif;
             font-size: clamp(52px, 8vw, 112px);
             font-weight: 700;
-            letter-spacing: -0.07em;
+            letter-spacing: 0.04em;
             line-height: 0.82;
             text-align: center;
         }
@@ -59,38 +59,13 @@
             font-weight: 700;
             letter-spacing: 0.08em;
             text-decoration: none;
-            text-transform: uppercase;
+            text-transform: none;
         }
         .work-filter-button:first-child,
         .work-filter-button:hover,
         .work-filter-button:focus-visible {
             background: #111;
             color: #fff;
-        }
-        .work-intro h2 span {
-            display: block;
-        }
-        .work-intro h2 span:last-child {
-            margin-left: clamp(48px, 8vw, 110px);
-        }
-        .work-intro-copy {
-            max-width: 360px;
-            justify-self: end;
-        }
-        .work-intro-copy p {
-            margin: 0;
-            color: #666;
-            font-size: clamp(14px, 1.4vw, 17px);
-            line-height: 1.55;
-        }
-        .work-intro-label {
-            display: block;
-            margin-bottom: 14px;
-            color: #111;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
         }
         .work-card-grid {
             display: grid;
@@ -100,13 +75,8 @@
             gap: clamp(24px, 5vw, 56px);
         }
         .work-card-grid-additional {
-            width: 100%;
             grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 24px;
-        }
-        .work-card-section-additional {
-            width: min(100%, 1180px);
-            padding-inline: 0;
         }
         .work-card-grid-additional .work-card-visual img {
             object-fit: cover;
@@ -150,13 +120,11 @@
             width: 100%;
             height: 100%;
             object-fit: contain;
+            transition: transform 220ms ease;
         }
         .work-card > a:hover .work-card-visual img,
         .work-card > a:focus-visible .work-card-visual img {
             transform: scale(1.025);
-        }
-        .work-card-visual img {
-            transition: transform 220ms ease;
         }
         .work-card-personal-brand .work-card-visual {
             background: #fff;
@@ -214,6 +182,15 @@
             margin: 0 auto;
             padding: 0 28px clamp(70px, 10vw, 120px);
         }
+        .work-card-section-heading {
+            margin: 0 0 clamp(28px, 4vw, 48px);
+            font-family: Roboto, "Open Sans", sans-serif;
+            font-size: clamp(36px, 5vw, 64px);
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            line-height: 1;
+            text-align: center;
+        }
         .contact-form-section.work-contact {
             display: grid;
             grid-template-columns: 1fr;
@@ -227,12 +204,6 @@
         }
         .contact-form-section.work-contact > div {
             text-align: center;
-        }
-        .contact-form-section.work-contact > h2,
-        .contact-form-section.work-contact > p,
-        .contact-form-section.work-contact .contact-form {
-            width: 100%;
-            margin: 0;
         }
         .contact-form-section.work-contact h2 {
             width: 100%;
@@ -277,7 +248,6 @@
         }
         @media (max-width: 760px) {
             .work-intro {
-                grid-template-columns: 1fr;
                 align-items: start;
                 gap: 36px;
                 padding-inline: 20px;
@@ -285,14 +255,7 @@
             .work-intro h2 {
                 font-size: clamp(48px, 15vw, 72px);
             }
-            .work-intro h2 span:last-child {
-                margin-left: 30px;
-            }
-            .work-intro-copy {
-                justify-self: start;
-            }
             .work-card-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 16px;
             }
             .work-card-grid-additional {
@@ -342,7 +305,7 @@
         <section class="work-intro" aria-labelledby="work-heading">
             <h2 id="work-heading">Work</h2>
             <nav class="work-filter-list" aria-label="Work categories">
-                <a class="work-filter-button" href="#work-projects">UI/UX</a>
+                <a class="work-filter-button" href="#work-projects">Ui/ux</a>
                 <a class="work-filter-button" href="#work-projects">Print</a>
                 <a class="work-filter-button" href="Personal Brand/index.html">Branding</a>
                 <a class="work-filter-button" href="#work-projects">Typography</a>
@@ -408,7 +371,8 @@
                 </div>
             </form>
         </section>
-        <section class="work-card-section work-card-section-additional" aria-label="Additional selected work projects">
+        <section class="work-card-section" aria-labelledby="more-work-heading">
+            <h2 class="work-card-section-heading" id="more-work-heading">Work</h2>
             <div class="work-card-grid work-card-grid-additional">
                 <article class="work-card">
                     <a href="Ramen/ramen.html?v=20260520" aria-label="Explore the Ramen project">
@@ -434,20 +398,6 @@
                                 <p class="work-card-type">Identity · UI/UX · Frontend</p>
                                 <h3 class="work-card-title">Personal Brand</h3>
                                 <p class="work-card-description">A portfolio identity focused on UI/UX design, frontend development, and project storytelling.</p>
-                            </div>
-                        </div>
-                    </a>
-                </article>
-                <article class="work-card">
-                    <a href="../contct/contact.html" aria-label="Go to the Contact page">
-                        <div class="work-card-visual">
-                            <div class="work-card-number" aria-hidden="true">03<span>CONTACT</span></div>
-                        </div>
-                        <div class="work-card-info">
-                            <div>
-                                <p class="work-card-type">Start a Conversation</p>
-                                <h3 class="work-card-title">Contact</h3>
-                                <p class="work-card-description">Have a project or question? Get in touch about UI/UX design and frontend work.</p>
                             </div>
                         </div>
                     </a>
