@@ -88,6 +88,13 @@
         }
         .work-card-grid {
             display: grid;
+            width: min(100%, 900px);
+            margin-inline: auto;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: clamp(24px, 5vw, 56px);
+        }
+        .work-card-grid-additional {
+            width: 100%;
             grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: clamp(18px, 3vw, 36px);
         }
@@ -101,15 +108,16 @@
         .work-card-visual {
             position: relative;
             display: grid;
-            min-height: clamp(260px, 38vw, 460px);
+            aspect-ratio: 16 / 9;
             overflow: hidden;
             place-items: center;
             background: #f5f5f3;
             transition: background 180ms ease, color 180ms ease;
         }
         .work-card-visual img {
-            width: min(72%, 320px);
-            height: auto;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
         }
         .work-card > a:hover .work-card-visual img,
         .work-card > a:focus-visible .work-card-visual img {
@@ -176,7 +184,7 @@
         }
         .contact-form-section.work-contact {
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: 1fr;
             gap: clamp(32px, 8vw, 96px);
             align-items: start;
             width: 100%;
@@ -184,6 +192,9 @@
             padding: clamp(70px, 10vw, 120px) max(28px, calc((100vw - 1064px) / 2));
             background: #fff;
             color: #111;
+        }
+        .contact-form-section.work-contact > div {
+            text-align: center;
         }
         .contact-form-section.work-contact > h2,
         .contact-form-section.work-contact > p,
@@ -203,6 +214,8 @@
         }
         .contact-form-section.work-contact .contact-form {
             display: grid;
+            width: min(100%, 700px);
+            margin: 0 auto;
             grid-template-columns: 1fr 1fr;
             gap: 18px;
         }
@@ -247,9 +260,6 @@
             .work-card-grid {
                 grid-template-columns: 1fr;
                 gap: 30px;
-            }
-            .work-card-visual {
-                min-height: 290px;
             }
             .work-card-section {
                 padding-inline: 20px;
@@ -330,20 +340,6 @@
                         </div>
                     </a>
                 </article>
-                <article class="work-card">
-                    <a href="../contct/contact.html" aria-label="Go to the Contact page">
-                        <div class="work-card-visual">
-                            <div class="work-card-number" aria-hidden="true">03<span>CONTACT</span></div>
-                        </div>
-                        <div class="work-card-info">
-                            <div>
-                                <p class="work-card-type">Start a Conversation</p>
-                                <h3 class="work-card-title">Contact</h3>
-                                <p class="work-card-description">Have a project or question? Get in touch about UI/UX design and frontend work.</p>
-                            </div>
-                        </div>
-                    </a>
-                </article>
             </div>
         </section>
         <section class="contact-form-section work-contact" aria-labelledby="contact-heading">
@@ -370,9 +366,59 @@
                 </label>
                 <div class="form-buttons">
                     <button type="submit">Send</button>
+                    <button type="reset">Reset</button>
                 </div>
             </form>
         </section>
+        <section class="work-card-section" aria-label="Additional selected work projects">
+            <div class="work-card-grid work-card-grid-additional">
+                <article class="work-card">
+                    <a href="Ramen/ramen.html?v=20260520" aria-label="Explore the Ramen project">
+                        <div class="work-card-visual">
+                            <div class="work-card-number" aria-hidden="true">01<span>RAMEN</span></div>
+                        </div>
+                        <div class="work-card-info">
+                            <div>
+                                <p class="work-card-type">UI/UX · Case Study</p>
+                                <h3 class="work-card-title">Ramen</h3>
+                                <p class="work-card-description">A ramen project page for portfolio work, visuals, and design details.</p>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card work-card-personal-brand">
+                    <a href="Personal Brand/index.html" aria-label="Explore the Personal Brand project">
+                        <div class="work-card-visual">
+                            <img src="../logo/Primary%20lockup%20specimen%20(1).png" alt="Primary Andy UI UX Design logo">
+                        </div>
+                        <div class="work-card-info">
+                            <div>
+                                <p class="work-card-type">Identity · UI/UX · Frontend</p>
+                                <h3 class="work-card-title">Personal Brand</h3>
+                                <p class="work-card-description">A portfolio identity focused on UI/UX design, frontend development, and project storytelling.</p>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+                <article class="work-card">
+                    <a href="../contct/contact.html" aria-label="Go to the Contact page">
+                        <div class="work-card-visual">
+                            <div class="work-card-number" aria-hidden="true">03<span>CONTACT</span></div>
+                        </div>
+                        <div class="work-card-info">
+                            <div>
+                                <p class="work-card-type">Start a Conversation</p>
+                                <h3 class="work-card-title">Contact</h3>
+                                <p class="work-card-description">Have a project or question? Get in touch about UI/UX design and frontend work.</p>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+        <div class="back-button-container">
+            <a class="back-button" href="../index.html">Back</a>
+        </div>
     </main>
     <footer>
         <div class="footer-links">
