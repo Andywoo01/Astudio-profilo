@@ -16,6 +16,12 @@
         main {
             overflow: hidden;
         }
+        footer,
+        footer p,
+        .footer-links {
+            justify-content: center;
+            text-align: center;
+        }
         .work-intro {
             display: grid;
             width: min(100%, 1120px);
@@ -95,8 +101,12 @@
         }
         .work-card-grid-additional {
             width: 100%;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: clamp(18px, 3vw, 36px);
+        }
+        .work-card-section-additional {
+            width: min(100%, 1180px);
+            padding-inline: 0;
         }
         .work-card {
             min-width: 0;
@@ -113,6 +123,13 @@
             place-items: center;
             background: #f5f5f3;
             transition: background 180ms ease, color 180ms ease;
+        }
+        .work-card-portrait .work-card-visual {
+            aspect-ratio: 3 / 4;
+        }
+        .work-card-tutorial-size .work-card-visual {
+            min-height: clamp(260px, 38vw, 460px);
+            aspect-ratio: auto;
         }
         .work-card-visual img {
             width: 100%;
@@ -203,10 +220,12 @@
             margin: 0;
         }
         .contact-form-section.work-contact h2 {
-            margin: 0 0 12px;
+            width: 100%;
+            margin: 0 auto 12px;
             color: #111;
-            font-size: clamp(42px, 6vw, 76px);
+            font-size: clamp(32px, 4vw, 52px);
             line-height: 0.95;
+            text-align: center;
         }
         .contact-form-section.work-contact p {
             color: #666;
@@ -258,8 +277,15 @@
                 justify-self: start;
             }
             .work-card-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 16px;
+            }
+            .work-card-grid-additional {
                 grid-template-columns: 1fr;
                 gap: 30px;
+            }
+            .work-card-tutorial-size .work-card-visual {
+                min-height: 290px;
             }
             .work-card-section {
                 padding-inline: 20px;
@@ -312,7 +338,7 @@
         </section>
         <section class="work-card-section" id="work-projects" aria-label="Selected work projects">
             <div class="work-card-grid">
-                <article class="work-card">
+                <article class="work-card work-card-portrait">
                     <a href="Ramen/ramen.html?v=20260520" aria-label="Explore the Ramen project">
                         <div class="work-card-visual">
                             <div class="work-card-number" aria-hidden="true">01<span>RAMEN</span></div>
@@ -326,7 +352,7 @@
                         </div>
                     </a>
                 </article>
-                <article class="work-card work-card-personal-brand">
+                <article class="work-card work-card-personal-brand work-card-portrait">
                     <a href="Personal Brand/index.html" aria-label="Explore the Personal Brand project">
                         <div class="work-card-visual">
                             <img src="../logo/Primary%20lockup%20specimen%20(1).png" alt="Primary Andy UI UX Design logo">
@@ -344,7 +370,7 @@
         </section>
         <section class="contact-form-section work-contact" aria-labelledby="contact-heading">
             <div>
-                <h2 id="contact-heading">Feel free<br>to contact me</h2>
+                <h2 id="contact-heading">Feel free to contact me</h2>
                 <p>I will respond to you no later than two days.</p>
             </div>
             <form class="contact-form" action="https://formspree.io/f/mwprbjgp" method="POST">
@@ -370,9 +396,9 @@
                 </div>
             </form>
         </section>
-        <section class="work-card-section" aria-label="Additional selected work projects">
+        <section class="work-card-section work-card-section-additional" aria-label="Additional selected work projects">
             <div class="work-card-grid work-card-grid-additional">
-                <article class="work-card">
+                <article class="work-card work-card-tutorial-size">
                     <a href="Ramen/ramen.html?v=20260520" aria-label="Explore the Ramen project">
                         <div class="work-card-visual">
                             <div class="work-card-number" aria-hidden="true">01<span>RAMEN</span></div>
@@ -386,7 +412,7 @@
                         </div>
                     </a>
                 </article>
-                <article class="work-card work-card-personal-brand">
+                <article class="work-card work-card-personal-brand work-card-tutorial-size">
                     <a href="Personal Brand/index.html" aria-label="Explore the Personal Brand project">
                         <div class="work-card-visual">
                             <img src="../logo/Primary%20lockup%20specimen%20(1).png" alt="Primary Andy UI UX Design logo">
@@ -400,7 +426,7 @@
                         </div>
                     </a>
                 </article>
-                <article class="work-card">
+                <article class="work-card work-card-tutorial-size">
                     <a href="../contct/contact.html" aria-label="Go to the Contact page">
                         <div class="work-card-visual">
                             <div class="work-card-number" aria-hidden="true">03<span>CONTACT</span></div>
