@@ -142,6 +142,7 @@
         .brand-wireframe-image { display: block; width: 100%; max-width: 480px; height: auto; margin-inline: auto; }
         .brand-business-card-mockup { width: 100%; max-width: 900px; }
         .brand-wireframe-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 36px); align-items: start; }
+        .brand-final-design-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .brand-wireframe-card { min-width: 0; }
         .brand-wireframe-card .brand-wireframe-image { width: 100%; max-width: none; }
         .brand-wireframe-card h3 { margin: 18px 0 0; font-family: Roboto, sans-serif; font-size: clamp(16px, 2vw, 20px); font-weight: 500; line-height: 1.35; text-align: center; }
@@ -190,6 +191,7 @@
             .brand-process-card:nth-child(4) { border-top: 1px solid var(--line); }
             .brand-related-grid { grid-template-columns: 1fr; }
             .brand-wireframe-grid { grid-template-columns: 1fr; gap: 42px; }
+            .brand-final-design-grid { grid-template-columns: 1fr; }
             .brand-sitemap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 38px; }
             .brand-sitemap-column:not(:last-child) .brand-sitemap-children::before { display: none; }
         }
@@ -301,12 +303,6 @@
                 </div>
             </div>
         </section>
-        <section class="brand-section brand-wireframe" aria-labelledby="business-card-heading">
-            <div class="brand-container">
-                <h2 class="brand-wireframe-heading" id="business-card-heading">Business Card</h2>
-                <img class="brand-wireframe-image brand-business-card-mockup" src="High_fildety/Andy_Business_Card_Mockup%20(2).png" alt="Andy UI UX Design business card mockup">
-            </div>
-        </section>
         <section class="brand-section brand-section--typography" aria-labelledby="typography-heading">
             <div class="brand-container">
                 <div class="brand-section-heading">
@@ -346,6 +342,12 @@
                         </div>
                     </div>
                 </article>
+            </div>
+        </section>
+        <section class="brand-section brand-wireframe" aria-labelledby="business-card-heading">
+            <div class="brand-container">
+                <h2 class="brand-wireframe-heading" id="business-card-heading">Business Card</h2>
+                <img class="brand-wireframe-image brand-business-card-mockup" src="High_fildety/Andy_Business_Card_Mockup%20(2).png" alt="Andy UI UX Design business card mockup">
             </div>
         </section>
         <section class="brand-section brand-sitemap" aria-labelledby="sitemap-heading">
@@ -412,6 +414,16 @@
         <section class="brand-section brand-wireframe" aria-label="Final Design">
             <div class="brand-container">
                 <h2 class="brand-wireframe-heading">Final Design</h2>
+                <div class="brand-wireframe-grid brand-final-design-grid">
+                    <article class="brand-wireframe-card">
+                        <img class="brand-wireframe-image" src="High_fildety/Andywoo_Home_Screen%201.png" alt="Final Andy Woo home screen design">
+                        <h3>Final Home Screen</h3>
+                    </article>
+                    <article class="brand-wireframe-card">
+                        <img class="brand-wireframe-image" src="High_fildety/Andywoo_Personal_work_02.png" alt="Final Andy Woo personal work page 02 design">
+                        <h3>Andywoo Personal Work 02</h3>
+                    </article>
+                </div>
             </div>
         </section>
         <section class="brand-section brand-contact" id="contact" aria-labelledby="contact-heading">
