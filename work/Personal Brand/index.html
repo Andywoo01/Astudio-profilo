@@ -44,14 +44,15 @@
         .menu-close { display: none; }
         .brand-container { width: min(100% - (var(--gutter) * 2), var(--content)); margin-inline: auto; }
         .brand-hero { display: grid; min-height: min(620px, calc(100svh - 76px)); grid-template-columns: 1fr; place-items: center; padding-block: clamp(64px, 9vw, 120px); background: var(--paper); }
+        .brand-hero--fullbleed { width: 100%; max-width: none; min-height: 0; margin: 0; padding: 0; }
         .brand-eyebrow, .brand-kicker { margin: 0 0 22px; font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; text-transform: uppercase; }
         .brand-eyebrow { display: flex; align-items: center; gap: 10px; }
         .brand-eyebrow::before { width: 24px; height: 1px; background: currentColor; content: ""; }
         .brand-hero h1 { max-width: 700px; margin: 0 0 24px; font-family: Roboto, sans-serif; font-size: clamp(54px, 8vw, 104px); font-weight: 500; letter-spacing: -.055em; line-height: .97; }
         .brand-hero h1 span { display: block; font-weight: 300; }
         .brand-hero-copy > p:not(.brand-eyebrow) { max-width: 470px; margin: 0 0 28px; color: var(--muted); font-size: clamp(15px, 1.4vw, 17px); }
-        .brand-logo-frame { display: grid; width: 100%; min-height: 430px; place-items: center; background: var(--paper); }
-        .brand-logo-frame img { width: min(82%, 520px); height: auto; }
+        .brand-logo-frame { display: grid; width: 100%; min-height: 0; place-items: center; overflow: hidden; background: var(--paper); }
+        .brand-logo-frame img { width: 100%; height: auto; object-fit: cover; }
         .brand-section { padding-block: clamp(72px, 9vw, 120px); }
         .brand-section--typography { padding-top: clamp(28px, 4vw, 48px); }
         .brand-section--typography .brand-section-heading { margin-bottom: 24px; }
@@ -179,8 +180,9 @@
             #nav-menu.active, #nav-menu.open { display: grid; }
             #nav-menu a { padding: 12px 0; text-align: center; }
             .brand-hero { min-height: auto; grid-template-columns: 1fr; gap: 38px; padding-block: 56px 66px; }
+            .brand-hero--fullbleed { padding: 0; }
             .brand-hero h1 { font-size: clamp(52px, 16vw, 78px); }
-            .brand-logo-frame { min-height: 300px; grid-column: 1; }
+            .brand-logo-frame { min-height: 0; grid-column: 1; }
             .brand-section-heading { align-items: start; flex-direction: column; }
             .brand-system-grid { grid-template-columns: 1fr; }
             .brand-tools { grid-template-columns: 1fr; gap: 28px; }
@@ -236,9 +238,9 @@
     </header>
 
     <main>
-        <section class="brand-container brand-hero">
+        <section class="brand-hero brand-hero--fullbleed">
             <div class="brand-logo-frame">
-                <img src="../../logo/Andy%20ui%20ux%20Logo.png" alt="Andy UI UX Design personal brand logo">
+                <img src="High_fildety/Business%20card%20layout_2.png" alt="Andy UI UX Design business card layout 2">
             </div>
         </section>
 
@@ -282,7 +284,7 @@
                         <div class="brand-element-content">
                             <div class="brand-logo-grid">
                                 <figure class="brand-logo-variation">
-                                    <img src="logo/Primary%20lockup%20specimen.png" alt="Primary Andy UI/UX Designer logo on a white background">
+                                    <img src="logo/Primary%20lockup%20specimen%20(1).png" alt="Primary Andy UI/UX Designer logo on a white background">
                                     <figcaption>Primary lockup</figcaption>
                                 </figure>
                                 <figure class="brand-logo-variation">
@@ -347,7 +349,7 @@
         <section class="brand-section brand-wireframe" aria-labelledby="business-card-heading">
             <div class="brand-container">
                 <h2 class="brand-wireframe-heading" id="business-card-heading">Business Card</h2>
-                <img class="brand-wireframe-image brand-business-card-mockup" src="High_fildety/Andy_Business_Card_Mockup%20(2).png" alt="Andy UI UX Design business card mockup">
+                <img class="brand-wireframe-image brand-business-card-mockup" src="High_fildety/Business%20card%20layout_2.png" alt="Andy UI UX Design business card layout 2">
             </div>
         </section>
         <section class="brand-section brand-sitemap" aria-labelledby="sitemap-heading">
@@ -473,7 +475,7 @@
                     <article class="brand-related-card">
                         <a href="../../index.html#work">
                             <div class="brand-related-image">
-                                <img src="logo/Primary%20lockup%20specimen.png" alt="Andy Woo personal brand logo" loading="lazy">
+                                <img src="logo/Primary%20lockup%20specimen%20(1).png" alt="Andy Woo personal brand logo" loading="lazy">
                             </div>
                             <p class="brand-related-meta">Identity · UI/UX · Frontend</p>
                             <h3 class="brand-related-title">Personal Brand</h3>
