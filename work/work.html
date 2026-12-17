@@ -71,7 +71,7 @@
             display: grid;
             width: min(100%, 900px);
             margin-inline: auto;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: clamp(24px, 5vw, 56px);
         }
         .work-card-grid-additional {
@@ -115,6 +115,7 @@
         }
         .work-card-portrait .work-card-visual {
             aspect-ratio: 3 / 4;
+            border-radius: 12px;
         }
         .work-card-visual img {
             width: 100%;
@@ -262,6 +263,7 @@
                 font-size: clamp(48px, 15vw, 72px);
             }
             .work-card-grid {
+                grid-template-columns: 1fr;
                 gap: 16px;
             }
             .work-card-grid-additional {
@@ -346,6 +348,18 @@
                             </div>
                         </div>
                     </a>
+                </article>
+                <article class="work-card work-card-placeholder work-card-portrait" aria-label="Placeholder project">
+                    <div class="work-card-visual">
+                        <div class="work-card-number" aria-hidden="true">03<span>COMING SOON</span></div>
+                    </div>
+                    <div class="work-card-info">
+                        <div>
+                            <p class="work-card-type">Placeholder</p>
+                            <h3 class="work-card-title">Coming Soon</h3>
+                            <p class="work-card-description">Reserved for a future project.</p>
+                        </div>
+                    </div>
                 </article>
             </div>
         </section>
