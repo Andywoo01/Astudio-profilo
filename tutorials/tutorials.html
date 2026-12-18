@@ -140,12 +140,14 @@
     .tutorial-visual {
       position: relative;
       display: grid;
-      min-height: clamp(260px, 38vw, 460px);
+      aspect-ratio: 16 / 9;
+      min-height: 0;
       overflow: hidden;
       place-items: center;
       background: var(--soft);
       transition: background 180ms ease, color 180ms ease;
     }
+    .tutorial-visual img { width: 100%; height: 100%; object-fit: cover; }
     .tutorial-number {
       padding: 24px;
       font-family: Roboto, sans-serif;
@@ -242,7 +244,7 @@
       .section-intro { max-width: 520px; }
       .future-grid { grid-template-columns: 1fr; }
       .tutorial-grid { grid-template-columns: 1fr; gap: 30px; }
-      .tutorial-visual { min-height: 290px; }
+      .tutorial-visual { min-height: 0; }
     }
     @media (max-width: 520px) {
       body { font-size: 14px; }
@@ -293,7 +295,7 @@
           <article class="tutorial-card">
             <a href="How%20to%20Create%20Your%20First%20Html/Firsthtml.html" aria-label="Read How to Create Your First HTML">
               <div class="tutorial-visual">
-                <div class="tutorial-number" aria-hidden="true">01<span>HTML</span></div>
+                <img src="How%20to%20Create%20Your%20First%20Html/image/html-tutorial-thumbnail.svg" alt="HTML document code shown in a browser window">
               </div>
               <div class="tutorial-info">
                 <div>
@@ -308,7 +310,7 @@
           <article class="tutorial-card">
             <a href="How%20to%20Create%20Your%20First%20Css/buildfirst_css.html" aria-label="Read How to Create Your First CSS">
               <div class="tutorial-visual">
-                <div class="tutorial-number" aria-hidden="true">02<span>CSS</span></div>
+                <img src="How%20to%20Create%20Your%20First%20Css/images/css-tutorial-thumbnail.svg" alt="CSS styles transforming a plain page into a colorful layout">
               </div>
               <div class="tutorial-info">
                 <div>
@@ -323,7 +325,7 @@
           <article class="tutorial-card">
             <a href="Github%20Hosting%20for%20web%203/github-hosting-for-web3.rebuilt.html" aria-label="Read GitHub Hosting for web 3">
               <div class="tutorial-visual">
-                <div class="tutorial-number" aria-hidden="true">03<span>GITHUB</span></div>
+                <img src="Github%20Hosting%20for%20web%203/images/github-pages-thumbnail.svg" alt="Website files publishing from a repository to a live webpage">
               </div>
               <div class="tutorial-info">
                 <div>
@@ -369,7 +371,7 @@
           <article class="future-card">
             <a href="How%20to%20Create%20Your%20First%20Html/Firsthtml.html">
               <div class="future-image">
-                <img src="How%20to%20Create%20Your%20First%20Html/image/Html.png" alt="HTML tutorial">
+                <img src="How%20to%20Create%20Your%20First%20Html/image/html-tutorial-thumbnail.svg" alt="HTML document code shown in a browser window">
               </div>
               <p class="tutorial-type">Foundations · Markup</p>
               <h3>How to Create Your First HTML</h3>
@@ -378,7 +380,9 @@
           </article>
           <article class="future-card">
             <a href="How%20to%20Create%20Your%20First%20Css/buildfirst_css.html">
-              <div class="future-image future-image--css">CSS</div>
+              <div class="future-image future-image--css">
+                <img src="How%20to%20Create%20Your%20First%20Css/images/css-tutorial-thumbnail.svg" alt="CSS styles transforming a plain page into a colorful layout">
+              </div>
               <p class="tutorial-type">Foundations · Styling</p>
               <h3>How to Create Your First CSS</h3>
               <p>Make a separate CSS file and use it to add colors, spacing, and visual styles.</p>
@@ -387,7 +391,7 @@
           <article class="future-card">
             <a href="Github%20Hosting%20for%20web%203/github-hosting-for-web3.rebuilt.html">
               <div class="future-image future-image--github">
-                <img src="Github%20Hosting%20for%20web%203/images/screen_7.png" alt="GitHub Pages hosting tutorial">
+                <img src="Github%20Hosting%20for%20web%203/images/github-pages-thumbnail.svg" alt="Website files publishing from a repository to a live webpage">
               </div>
               <p class="tutorial-type">Publishing · GitHub Pages</p>
               <h3>GitHub Hosting for Web 3</h3>

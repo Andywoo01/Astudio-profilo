@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#F2F0EB"/>
+  <circle cx="1070" cy="112" r="188" fill="#E4E9F0"/>
+  <path d="M0 560C205 482 371 516 541 675H0V560Z" fill="#E5DED3"/>
+  <text x="76" y="106" fill="#5D6470" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">BEGINNER WEB DEVELOPMENT</text>
+  <text x="70" y="232" fill="#121416" font-family="Arial, sans-serif" font-size="118" font-weight="700" letter-spacing="-8">HTML</text>
+  <text x="80" y="282" fill="#4A5058" font-family="Arial, sans-serif" font-size="29" font-weight="400">Your first webpage starts here.</text>
+  <g transform="translate(536 146)">
+    <rect width="588" height="378" rx="18" fill="#17191D"/>
+    <path d="M18 0H570C579.941 0 588 8.05888 588 18V58H0V18C0 8.05888 8.05887 0 18 0Z" fill="#282B31"/>
+    <circle cx="30" cy="29" r="7" fill="#F18777"/>
+    <circle cx="55" cy="29" r="7" fill="#E6C16B"/>
+    <circle cx="80" cy="29" r="7" fill="#8DBB91"/>
+    <text x="38" y="113" fill="#7E8792" font-family="Arial, sans-serif" font-size="18">01</text>
+    <text x="80" y="113" fill="#81B9E9" font-family="Consolas, monospace" font-size="22">&lt;!doctype html&gt;</text>
+    <text x="38" y="158" fill="#7E8792" font-family="Arial, sans-serif" font-size="18">02</text>
+    <text x="80" y="158" fill="#E7A8C6" font-family="Consolas, monospace" font-size="22">&lt;html lang="en"&gt;</text>
+    <text x="38" y="203" fill="#7E8792" font-family="Arial, sans-serif" font-size="18">03</text>
+    <text x="80" y="203" fill="#E7A8C6" font-family="Consolas, monospace" font-size="22">  &lt;head&gt;</text>
+    <text x="38" y="248" fill="#7E8792" font-family="Arial, sans-serif" font-size="18">04</text>
+    <text x="80" y="248" fill="#E6C16B" font-family="Consolas, monospace" font-size="22">    &lt;title&gt;</text>
+    <text x="214" y="248" fill="#E8E9EB" font-family="Consolas, monospace" font-size="22">My First Page</text>
+    <text x="386" y="248" fill="#E6C16B" font-family="Consolas, monospace" font-size="22">&lt;/title&gt;</text>
+    <text x="38" y="293" fill="#7E8792" font-family="Arial, sans-serif" font-size="18">05</text>
+    <text x="80" y="293" fill="#E7A8C6" font-family="Consolas, monospace" font-size="22">  &lt;/head&gt;</text>
+    <text x="38" y="338" fill="#7E8792" font-family="Arial, sans-serif" font-size="18">06</text>
+    <text x="80" y="338" fill="#E7A8C6" font-family="Consolas, monospace" font-size="22">  &lt;body&gt;Hello, world!&lt;/body&gt;</text>
+  </g>
+  <rect x="78" y="327" width="108" height="6" rx="3" fill="#D58B60"/>
+  <text x="80" y="396" fill="#5D6470" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">LEARN THE STRUCTURE</text>
+</svg>
