@@ -60,13 +60,11 @@
         .brand-section-title { max-width: 620px; margin: 0; font-family: Roboto, sans-serif; font-size: clamp(38px, 6vw, 68px); font-weight: 400; letter-spacing: -.055em; line-height: 1.03; }
         .brand-section-intro { max-width: 390px; margin: 0 0 4px; color: var(--muted); font-size: 14px; }
         .brand-system-grid { display: grid; grid-template-columns: 1fr; gap: clamp(18px, 3vw, 36px); }
-        .brand-tools { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: clamp(32px, 8vw, 120px); align-items: center; border-top: 1px solid var(--line); }
-        .brand-tools-heading { display: block; margin: 0; text-align: center; }
-        .brand-tools-heading .brand-kicker { margin-bottom: 12px; }
-        .brand-tools-heading .brand-section-title { max-width: none; font-size: clamp(20px, 2.4vw, 30px); font-weight: 800; letter-spacing: 0; }
-        .brand-tools-grid { display: grid; margin: 0; padding: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px clamp(24px, 5vw, 64px); list-style: none; }
-        .brand-tool { min-height: 0; padding: 0; color: var(--muted); font-size: 15px; line-height: 1.65; text-align: center; }
-        .brand-tool h3 { margin: 0; font-family: "Open Sans", sans-serif; font-size: 15px; font-weight: 400; line-height: 1.65; }
+        .brand-problem { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px; align-items: start; margin-bottom: clamp(32px, 5vw, 62px); }
+        .brand-problem-label { margin: 8px 0 0; color: var(--muted); font-size: 13px; font-weight: 600; }
+        .brand-problem-content { display: grid; gap: 24px; }
+        .brand-problem-copy { display: grid; max-width: 620px; gap: 16px; }
+        .brand-problem-copy p { margin: 0; color: var(--muted); font-size: 14px; }
         .brand-element { min-height: 330px; background: var(--paper); }
         .brand-element-label { display: flex; min-height: 54px; align-items: center; margin: 0; padding: 0 18px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
         .brand-element-content { display: grid; min-height: 276px; padding: 30px; place-items: center; }
@@ -185,7 +183,8 @@
             .brand-logo-frame { min-height: 0; grid-column: 1; }
             .brand-section-heading { align-items: start; flex-direction: column; }
             .brand-system-grid { grid-template-columns: 1fr; }
-            .brand-tools { grid-template-columns: 1fr; gap: 28px; }
+            .brand-problem { grid-template-columns: 1fr; gap: 12px; }
+            .brand-problem-label { margin-top: 0; }
             .brand-process { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .brand-process-card { padding: 20px 16px 22px 0; }
             .brand-process-card + .brand-process-card { padding-left: 16px; }
@@ -201,9 +200,6 @@
             .brand-header-inner { width: calc(100% - 40px); }
             .brand-container { width: calc(100% - 40px); }
             .brand-system-grid { gap: 20px; }
-            .brand-tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
-            .brand-tool { min-height: 0; gap: 8px; padding: 0; }
-            .brand-tool h3 { font-size: 15px; }
             .brand-element { min-height: 250px; }
             .brand-element-content { min-height: 196px; }
             .brand-logo-grid { grid-template-columns: 1fr; }
@@ -246,25 +242,18 @@
 
         <section class="brand-section" aria-labelledby="identity-title">
             <div class="brand-container">
-                <section class="brand-tools" aria-labelledby="process-software-heading">
-                    <div class="brand-section-heading brand-tools-heading">
-                        <div>
-                            <p class="brand-kicker" id="process-software-heading">Process  Software</p>
+                <section class="brand-problem" aria-labelledby="personal-story-heading">
+                    <p class="brand-problem-label">Personal Brand</p>
+                    <div class="brand-problem-content">
+                        <h2 class="brand-section-title" id="personal-story-heading">The Personal Story</h2>
+                        <div class="brand-problem-copy">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                            <p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio, et feugiat massa posuere in. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
                         </div>
                     </div>
-                    <ul class="brand-tools-grid">
-                        <li class="brand-tool"><h3>Lorem ipsum</h3></li>
-                        <li class="brand-tool"><h3>Dolor sit amet</h3></li>
-                        <li class="brand-tool"><h3>Consectetur adipiscing elit</h3></li>
-                        <li class="brand-tool"><h3>Sed do eiusmod</h3></li>
-                        <li class="brand-tool"><h3>Tempor incididunt</h3></li>
-                        <li class="brand-tool"><h3>Ut labore et dolore</h3></li>
-                    </ul>
                 </section>
-                <div class="brand-section-heading">
-                    <h2 class="brand-section-title" id="problem-heading">The Problem</h2>
-                    <p class="brand-section-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                </div>
                 <div class="brand-section-heading">
                     <div>
                         <p class="brand-kicker">Logo Concepts</p>
