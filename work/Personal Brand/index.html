@@ -7,7 +7,7 @@
     <meta name="keywords" content="personal brand, ui ux design, frontend 
     developer, portfolio, case study">
     <meta name="description" content="A personal brand design page by Andy, focused on meaningful digital experiences and collaboration.">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <title>Andyuiuxdesign | Personal Brand</title>
     <link rel="icon" type="image/png" sizes="32x32" href="../../logo/Andy-uiux-favicon-32.png?v=2">
     <link rel="icon" type="image/png" sizes="512x512" href="../../logo/Andy-uiux-favicon-512.png?v=2">
@@ -45,12 +45,7 @@
         .brand-container { width: min(100% - (var(--gutter) * 2), var(--content)); margin-inline: auto; }
         .brand-hero { display: grid; min-height: min(620px, calc(100svh - 76px)); grid-template-columns: 1fr; place-items: center; padding-block: clamp(64px, 9vw, 120px); background: var(--paper); }
         .brand-hero--fullbleed { width: 100%; max-width: none; min-height: 0; margin: 0; padding: 0; }
-        .brand-eyebrow, .brand-kicker { margin: 0 0 22px; font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; text-transform: uppercase; }
-        .brand-eyebrow { display: flex; align-items: center; gap: 10px; }
-        .brand-eyebrow::before { width: 24px; height: 1px; background: currentColor; content: ""; }
-        .brand-hero h1 { max-width: 700px; margin: 0 0 24px; font-family: Roboto, sans-serif; font-size: clamp(54px, 8vw, 104px); font-weight: 500; letter-spacing: -.055em; line-height: .97; }
-        .brand-hero h1 span { display: block; font-weight: 300; }
-        .brand-hero-copy > p:not(.brand-eyebrow) { max-width: 470px; margin: 0 0 28px; color: var(--muted); font-size: clamp(15px, 1.4vw, 17px); }
+        .brand-kicker { margin: 0 0 22px; font-size: 11px; font-weight: 700; letter-spacing: .14em; line-height: 1.5; text-transform: uppercase; }
         .brand-logo-frame { display: grid; width: 100%; min-height: 0; place-items: center; overflow: hidden; background: var(--paper); }
         .brand-logo-frame img { width: 100%; height: auto; object-fit: cover; }
         .brand-section { padding-block: clamp(72px, 9vw, 120px); }
@@ -58,7 +53,6 @@
         .brand-section--typography .brand-section-heading { margin-bottom: 24px; }
         .brand-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: clamp(32px, 5vw, 62px); }
         .brand-section-title { max-width: 620px; margin: 0; font-family: Roboto, sans-serif; font-size: clamp(38px, 6vw, 68px); font-weight: 400; letter-spacing: -.055em; line-height: 1.03; }
-        .brand-section-intro { max-width: 390px; margin: 0 0 4px; color: var(--muted); font-size: 14px; }
         .brand-system-grid { display: grid; grid-template-columns: 1fr; gap: clamp(18px, 3vw, 36px); }
         .brand-problem { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px; align-items: start; margin-bottom: clamp(32px, 5vw, 62px); }
         .brand-problem-label { margin: 8px 0 0; color: var(--muted); font-size: 13px; font-weight: 600; }
@@ -68,8 +62,6 @@
         .brand-element { min-height: 330px; background: var(--paper); }
         .brand-element-label { display: flex; min-height: 54px; align-items: center; margin: 0; padding: 0 18px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
         .brand-element-content { display: grid; min-height: 276px; padding: 30px; place-items: center; }
-        .brand-element-content img { width: min(86%, 430px); }
-        .brand-monogram { display: grid; width: 170px; height: 170px; place-items: center; border: 1px solid var(--ink); font-family: Roboto, sans-serif; font-size: 104px; font-weight: 700; line-height: 1; }
         .brand-element--palette .brand-element-content { padding: 0; }
         .brand-palette { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); align-self: stretch; }
         .brand-swatch { display: flex; align-items: end; min-height: 220px; padding: 16px; background: var(--paper); }
@@ -110,14 +102,6 @@
         .brand-submit:hover { background: var(--paper); color: var(--ink); }
         .brand-back-link { display: flex; width: fit-content; margin: 32px auto 0; }
         .brand-form-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
-        .brand-reset { background: var(--ink); color: var(--paper); }
-        .brand-reset:hover { background: var(--paper); color: var(--ink); }
-        .brand-process { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
-        .brand-process-card { min-height: 210px; padding: 23px 20px 10px 0; }
-        .brand-process-card + .brand-process-card { padding-left: 20px; border-left: 1px solid var(--line); }
-        .brand-process-card span { display: block; margin-bottom: 30px; color: var(--muted); font-size: 11px; }
-        .brand-process-card h3 { margin: 0 0 9px; font-family: Roboto, sans-serif; font-size: 20px; font-weight: 500; }
-        .brand-process-card p { max-width: 250px; margin: 0; color: var(--muted); font-size: 13px; }
         .brand-related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
         .brand-related-card { min-width: 0; }
         .brand-related-card a { display: block; text-decoration: none; }
@@ -135,9 +119,8 @@
         .brand-sitemap { border-top: 1px solid var(--line); background: #f8f8f6; }
         .brand-sitemap-heading { justify-content: center; margin-bottom: clamp(42px, 6vw, 72px); text-align: center; }
         .brand-sitemap-heading .brand-kicker { margin-bottom: 12px; color: var(--muted); }
-        .brand-wireframe-heading { width: min(100% - (var(--gutter) * 2), var(--content)); margin-inline: auto; text-align: center; }
         .brand-wireframe { border-top: 1px solid var(--line); background: var(--paper); }
-        .brand-wireframe-heading { margin: 0 0 clamp(32px, 5vw, 62px); }
+        .brand-wireframe-heading { width: min(100% - (var(--gutter) * 2), var(--content)); margin: 0 auto clamp(32px, 5vw, 62px); text-align: center; }
         .brand-wireframe-image { display: block; width: 100%; max-width: 480px; height: auto; margin-inline: auto; }
         .brand-business-card-mockup { width: 100%; max-width: 900px; }
         .brand-wireframe-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 36px); align-items: start; }
@@ -146,26 +129,6 @@
         .brand-wireframe-card .brand-wireframe-image { width: 100%; max-width: none; }
         .brand-wireframe-card h3 { margin: 18px 0 0; font-family: Roboto, sans-serif; font-size: clamp(16px, 2vw, 20px); font-weight: 500; line-height: 1.35; text-align: center; }
         .brand-sitemap-image { display: block; width: 100%; height: auto; margin-inline: auto; }
-        .brand-sitemap-map { width: 100%; }
-        .brand-sitemap-entry { display: grid; max-width: 260px; min-height: 80px; margin: 0 auto 68px; place-items: center; border: 1px solid #1b1b1b; background: var(--paper); text-align: center; }
-        .brand-sitemap-entry small { display: block; margin-bottom: 2px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-        .brand-sitemap-entry strong { font-family: Roboto, sans-serif; font-size: 24px; font-weight: 500; }
-        .brand-sitemap-entry::after { position: absolute; width: 1px; height: 68px; margin-top: 148px; background: #1b1b1b; content: ""; }
-        .brand-sitemap-entry { position: relative; }
-        .brand-sitemap-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2.3vw, 28px); }
-        .brand-sitemap-column { position: relative; }
-        .brand-sitemap-node { display: flex; min-height: 58px; align-items: center; justify-content: center; border: 1px solid #1b1b1b; background: var(--paper); font-size: 14px; font-weight: 700; text-align: center; text-decoration: none; }
-        .brand-sitemap-children { display: grid; margin-top: 34px; gap: 16px; }
-        .brand-sitemap-children .brand-sitemap-node { min-height: 48px; justify-content: flex-start; padding-inline: 18px; font-size: 12px; font-weight: 500; }
-        .brand-sitemap-column:not(:last-child) .brand-sitemap-children::before { position: absolute; top: 58px; left: 50%; width: calc(100% + clamp(14px, 2.3vw, 28px)); height: 1px; background: #1b1b1b; content: ""; }
-        .brand-sitemap-column:first-child .brand-sitemap-children { border-left: 1px solid #1b1b1b; }
-        .brand-sitemap-column:first-child .brand-sitemap-children .brand-sitemap-node { width: calc(100% - 18px); margin-left: 18px; }
-        .brand-sitemap-column:nth-child(n + 3) .brand-sitemap-children { border-left: 1px solid #1b1b1b; }
-        .brand-sitemap-column:nth-child(n + 3) .brand-sitemap-children .brand-sitemap-node { width: calc(100% - 18px); margin-left: 18px; }
-        .brand-sitemap-column:nth-child(2) .brand-sitemap-children { border-left: 1px solid #1b1b1b; }
-        .brand-sitemap-column:nth-child(2) .brand-sitemap-children .brand-sitemap-node { width: calc(100% - 18px); margin-left: 18px; }
-        .brand-sitemap-children .brand-sitemap-node { position: relative; }
-        .brand-sitemap-children .brand-sitemap-node::before { position: absolute; top: 50%; left: -18px; width: 18px; height: 1px; background: #1b1b1b; content: ""; }
         .brand-footer { border-top: 1px solid var(--line); padding-block: 36px 26px; }
         .brand-footer-inner { display: grid; justify-items: center; gap: 20px; text-align: center; }
         .brand-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; }
@@ -179,22 +142,14 @@
             #nav-menu a { padding: 12px 0; text-align: center; }
             .brand-hero { min-height: auto; grid-template-columns: 1fr; gap: 38px; padding-block: 56px 66px; }
             .brand-hero--fullbleed { padding: 0; }
-            .brand-hero h1 { font-size: clamp(52px, 16vw, 78px); }
             .brand-logo-frame { min-height: 0; grid-column: 1; }
             .brand-section-heading { align-items: start; flex-direction: column; }
             .brand-system-grid { grid-template-columns: 1fr; }
             .brand-problem { grid-template-columns: 1fr; gap: 12px; }
             .brand-problem-label { margin-top: 0; }
-            .brand-process { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .brand-process-card { padding: 20px 16px 22px 0; }
-            .brand-process-card + .brand-process-card { padding-left: 16px; }
-            .brand-process-card:nth-child(3) { border-top: 1px solid var(--line); border-left: 0; }
-            .brand-process-card:nth-child(4) { border-top: 1px solid var(--line); }
             .brand-related-grid { grid-template-columns: 1fr; }
             .brand-wireframe-grid { grid-template-columns: 1fr; gap: 42px; }
             .brand-final-design-grid { grid-template-columns: 1fr; }
-            .brand-sitemap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 38px; }
-            .brand-sitemap-column:not(:last-child) .brand-sitemap-children::before { display: none; }
         }
         @media (max-width: 520px) {
             .brand-header-inner { width: calc(100% - 40px); }
@@ -204,10 +159,6 @@
             .brand-element-content { min-height: 196px; }
             .brand-logo-grid { grid-template-columns: 1fr; }
             .brand-typography-grid { grid-template-columns: 1fr; }
-            .brand-process-card span { margin-bottom: 18px; }
-            .brand-sitemap-entry { max-width: 220px; }
-            .brand-sitemap-grid { grid-template-columns: 1fr; }
-            .brand-sitemap-column .brand-sitemap-children { margin-bottom: 4px; }
         }
     </style>
 </head>
@@ -443,7 +394,7 @@
                     <div class="brand-field brand-field-wide"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
                     <div class="brand-form-buttons">
                         <button class="brand-submit" type="submit">Send message</button>
-                        <button class="brand-submit brand-reset" type="reset">Reset</button>
+                        <button class="brand-submit" type="reset">Reset</button>
                     </div>
                 </form>
             </div>
