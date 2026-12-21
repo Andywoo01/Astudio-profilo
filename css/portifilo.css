@@ -1065,7 +1065,7 @@ main {
     width: 100%;
     max-width: none;
     padding: clamp(56px, 9vw, 110px) 24px;
-    background: var(--soft);
+    background: var(--paper);
     text-align: left;
 }
 
@@ -1110,6 +1110,30 @@ main {
 .contact-form button[type="submit"] {
     background: var(--ink);
     color: var(--paper);
+}
+
+.site-footer {
+    display: grid;
+    justify-items: center;
+    gap: 20px;
+    padding: 36px 24px 26px;
+    text-align: center;
+}
+
+.site-footer .footer-links {
+    gap: 12px 28px;
+    padding: 0;
+}
+
+.site-footer .footer-links a {
+    font-size: 12px;
+}
+
+.site-footer > p {
+    width: auto;
+    margin: 0;
+    color: var(--muted);
+    font-size: 10px;
 }
 
 footer, .footer-links {
