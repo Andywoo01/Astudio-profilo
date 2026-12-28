@@ -185,6 +185,126 @@
     .future-card h3 { margin: 0 0 8px; font-family: Roboto, sans-serif; font-size: clamp(18px, 2vw, 24px); line-height: 1.15; }
     .future-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
 
+    .ai-skills-section {
+      padding-block: clamp(72px, 9vw, 112px);
+      background: #fff;
+    }
+    .ai-skills-heading {
+      margin-bottom: clamp(28px, 4vw, 44px);
+    }
+    .ai-skills-heading .section-title {
+      font-size: clamp(40px, 6vw, 72px);
+    }
+    .ai-skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(24px, 3.5vw, 48px);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .ai-skill {
+      min-width: 0;
+      border-bottom: 1px solid #dcdcdc;
+    }
+    .ai-skill summary {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr) 22px;
+      align-items: center;
+      min-height: 68px;
+      cursor: pointer;
+      list-style: none;
+    }
+    .ai-skill summary::-webkit-details-marker { display: none; }
+    .ai-skill summary:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 4px;
+    }
+    .ai-skill-number {
+      color: #b8aabb;
+      font-family: Roboto, sans-serif;
+      font-size: 18px;
+      font-weight: 400;
+      font-variant-numeric: tabular-nums;
+    }
+    .ai-skill-name {
+      min-width: 0;
+      font-family: Roboto, sans-serif;
+      font-size: clamp(17px, 1.65vw, 23px);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .ai-skill-icon {
+      position: relative;
+      width: 22px;
+      height: 22px;
+      color: #ff5a45;
+      transition: transform 180ms ease, color 180ms ease;
+    }
+    .ai-skill-icon::before,
+    .ai-skill-icon::after {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 12px;
+      height: 1px;
+      background: currentColor;
+      content: "";
+      transform: translate(-50%, -50%);
+    }
+    .ai-skill-icon::after { transform: translate(-50%, -50%) rotate(90deg); }
+    .ai-skill details[open] .ai-skill-icon {
+      color: #111;
+      transform: rotate(45deg);
+    }
+    .ai-skill-topics {
+      display: grid;
+      gap: 7px;
+      margin: 0;
+      padding: 0 22px 20px 38px;
+      color: var(--muted);
+      font-size: 13px;
+      list-style: none;
+    }
+    .ai-skill-project {
+      margin: 0 22px 22px 38px;
+      padding-top: 17px;
+      border-top: 1px solid #dcdcdc;
+    }
+    .ai-skill-project-label {
+      margin: 0 0 5px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .ai-skill-project-title {
+      margin: 0 0 5px;
+      font-family: Roboto, sans-serif;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+    .ai-skill-project-description {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .ai-skill-project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .ai-skill-project-links a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     .button {
       display: inline-flex;
       min-height: 48px;
@@ -245,6 +365,8 @@
       .future-grid { grid-template-columns: 1fr; }
       .tutorial-grid { grid-template-columns: 1fr; gap: 30px; }
       .tutorial-visual { min-height: 0; }
+      .ai-skills-grid { grid-template-columns: 1fr; }
+      .ai-skill summary { min-height: 62px; }
     }
     @media (max-width: 520px) {
       body { font-size: 14px; }
@@ -271,6 +393,7 @@
         <a href="../index.html#about">About</a>
         <a href="#contact">Contact</a>
         <a href="tutorials.html" aria-current="page">Tutorials</a>
+        <a href="#ai-skills">AI Skills</a>
         <div class="nav-social" aria-label="Social media">
           <a href="https://github.com/Andywoo01/Astudio-profilo/" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://www.instagram.com/andyuiuxdesign01/" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -337,6 +460,41 @@
             </a>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="ai-skills-section section" id="ai-skills" aria-labelledby="ai-skills-title">
+      <div class="container">
+        <div class="section-heading ai-skills-heading">
+          <div>
+            <h2 class="section-title" id="ai-skills-title">AI Skills</h2>
+          </div>
+        </div>
+        <ul class="ai-skills-grid">
+          <li class="ai-skill">
+            <details>
+              <summary>
+                <span class="ai-skill-number">01</span>
+                <span class="ai-skill-name">Impeccable Claude skill</span>
+                <span class="ai-skill-icon" aria-hidden="true"></span>
+              </summary>
+              <ul class="ai-skill-topics">
+                <li>Visual direction</li>
+                <li>Interface polish</li>
+                <li>Interaction craft</li>
+              </ul>
+              <div class="ai-skill-project">
+                <p class="ai-skill-project-label">Project example</p>
+                <h3 class="ai-skill-project-title">Personal Brand portfolio</h3>
+                <p class="ai-skill-project-description">A personal portfolio that brings together visual identity, project storytelling, and impeccable interaction craft.</p>
+                <div class="ai-skill-project-links">
+                  <a href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener noreferrer">GitHub repo</a>
+                  <a href="../index.html">View example</a>
+                </div>
+              </div>
+            </details>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -416,6 +574,7 @@
         <a href="../index.html#about">About</a>
         <a href="#contact">Contact</a>
         <a href="tutorials.html" aria-current="page">Tutorials</a>
+        <a href="#ai-skills">AI Skills</a>
         <a href="https://github.com/Andywoo01/Astudio-profilo/" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.instagram.com/andyuiuxdesign01/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.pinterest.com/Andyuiuxdesign/" target="_blank" rel="noopener noreferrer">Pinterest</a>

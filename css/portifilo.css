@@ -1153,6 +1153,21 @@ footer p, .footer-links p {
     text-align: center;
 }
 
+footer.png-footer {
+    display: block;
+    width: 100vw;
+    margin-top: 36px;
+    margin-left: calc(50% - 50vw);
+    padding: 0;
+    border: 0;
+}
+
+.png-footer img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .brand-hero, .brand-contact {
     border-radius: 0;
 }
