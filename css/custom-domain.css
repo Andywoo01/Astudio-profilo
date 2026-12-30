@@ -173,21 +173,25 @@ html.css-tutorial-page .step h2 {
 
 .back {
     display: inline-flex;
+    width: 126px;
+    height: 60px;
     align-items: center;
     justify-content: center;
-    width: 990px;
-    max-width: 100%;
-    height: 300px;
-    margin: 20px 0;
+    margin: 0;
+    padding: 0;
     background: #000;
+    border: 1px solid #000;
     border-radius: 0;
     text-decoration: none;
     color: #fff;
-    font-size: 45px;
+    font-size: 32px;
     font-weight: 700;
+    line-height: 1.2;
     text-align: center;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
+.back:hover,
 .back:focus-visible {
     background: #222;
 }

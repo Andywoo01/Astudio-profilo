@@ -113,6 +113,7 @@
     h1 { max-width: 720px; margin-bottom: 24px; font-size: clamp(54px, 8.3vw, 110px); font-weight: 500; line-height: 0.97; }
     h1 span { display: block; font-weight: 300; }
     .hero-copy > p { max-width: 470px; margin-bottom: 28px; color: var(--muted); font-size: clamp(15px, 1.4vw, 17px); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .button {
       display: inline-flex;
       min-height: 48px;
@@ -129,6 +130,8 @@
       transition: background 160ms ease, color 160ms ease;
     }
     .button:hover { background: var(--paper); color: var(--ink); }
+    .button--outline { background: var(--paper); color: var(--ink); }
+    .button--outline:hover { background: var(--ink); color: var(--paper); }
     .hero-portrait { position: relative; width: min(100%, 430px); justify-self: end; margin: 0; padding: 0 0 18px 18px; }
     .hero-portrait::before { position: absolute; z-index: -1; inset: 18px 18px 0 0; border: 1px solid var(--ink); content: ""; }
     .hero-portrait img { width: 100%; aspect-ratio: 0.84; object-fit: cover; object-position: center 35%; filter: grayscale(100%); }
@@ -263,6 +266,10 @@
       <div class="hero-copy">
         <h1 id="hero-title">Designing <span>with people</span> in mind.</h1>
         <p>I turn thoughtful research and clear ideas into digital experiences that feel simple, useful, and human.</p>
+        <div class="hero-actions" aria-label="Hero actions">
+          <a class="button" href="#work">View work</a>
+          <a class="button button--outline" href="contct/contact.html">Contact</a>
+        </div>
       </div>
       <figure class="hero-portrait">
         <img src="images/Andy_01.png" alt="Portrait of Andy Woo" fetchpriority="high">
@@ -316,7 +323,7 @@
         <div class="process-grid">
           <article class="process-card"><span>01 / Understand</span><h3>Research</h3><p>Learn about the people, their needs, and the problem worth solving.</p></article>
           <article class="process-card"><span>02 / Explore</span><h3>Plan</h3><p>Shape ideas into journeys, sketches, site maps, and wireframes.</p></article>
-          <article class="process-card"><span>03 / Make</span><h3>Design</h3><p>Use <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">ui-ux-pro-max-skill</a> to create clear interfaces with considered layout, type, and detail.</p></article>
+          <article class="process-card"><span>03 / Make</span><h3>Design</h3><p>Create clear interfaces with considered layout, type, and detail.</p></article>
           <article class="process-card"><span>04 / Refine</span><h3>Build</h3><p>Bring the design to life, test it, and make it work at every size.</p></article>
         </div>
       </div>
@@ -354,6 +361,7 @@
           <div class="field field--wide"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
           <div class="contact-form-actions">
             <button class="button" type="submit">Send message</button>
+            <button class="button" type="reset">Reset</button>
           </div>
         </form>
       </div>

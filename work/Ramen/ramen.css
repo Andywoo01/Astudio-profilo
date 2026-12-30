@@ -741,3 +741,37 @@ footer p {
         margin-left: -22px;
     }
 }
+/* Shared portfolio back-button style */
+.back-button-container {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin: 24px 0;
+    text-align: center;
+}
+
+.back-button {
+    display: inline-flex;
+    width: 126px;
+    height: 60px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid #000;
+    border-radius: 0;
+    background: #000;
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    text-align: center;
+    transition: background 160ms ease, color 160ms ease;
+}
+
+.back-button:hover,
+.back-button:focus-visible {
+    background: #333;
+    color: #fff;
+}
