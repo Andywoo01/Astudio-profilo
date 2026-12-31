@@ -43,7 +43,6 @@
     }
     img { display: block; max-width: 100%; }
     a { color: inherit; text-decoration: none; }
-    a:focus-visible { text-decoration: none; }
     a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
       outline: 2px solid var(--ink);
       outline-offset: 4px;
@@ -136,7 +135,7 @@
     .section-intro { max-width: 390px; margin-bottom: 4px; color: var(--muted); font-size: 14px; }
     .tutorial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 3vw, 36px); }
     .tutorial-card { min-width: 0; }
-    .tutorial-card > a { display: block; text-decoration: none; }
+    .tutorial-card > a, .future-card > a { display: block; text-decoration: none; }
     .tutorial-visual {
       position: relative;
       display: grid;
@@ -170,7 +169,6 @@
     .tutorial-title { margin-bottom: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 500; line-height: 1.2; }
     .tutorial-description { max-width: 480px; margin: 8px 0 18px; color: var(--muted); font-size: 13px; line-height: 1.6; }
     .future-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.5vw, 32px); }
-    .future-card > a { display: block; text-decoration: none; }
     .future-image {
       display: grid;
       aspect-ratio: 16 / 9;
@@ -322,7 +320,6 @@
     }
     .button:hover { background: var(--paper); color: var(--ink); }
     .contact-section { text-align: center; }
-    .contact-copy .section-kicker { margin-bottom: 12px; }
     .contact-copy .section-title { max-width: 430px; margin: 0 auto 18px; }
     .contact-copy > p:not(.section-kicker) { max-width: 360px; margin: 0 auto 24px; color: var(--muted); }
     .contact-form { display: grid; width: min(100%, 520px); grid-template-columns: 1fr; gap: 18px 16px; margin-inline: auto; text-align: left; }
@@ -355,12 +352,37 @@
       background: var(--paper);
       color: var(--ink);
     }
-
-    .site-footer { padding-block: 36px 26px; border-top: 1px solid var(--line); }
-    .footer-inner { display: grid; justify-items: center; gap: 20px; text-align: center; }
-    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; }
-    .footer-links a { font-size: 11px; font-weight: 600; text-decoration: none; }
-    .copyright { margin-bottom: 0; color: var(--muted); font-size: 10px; }
+    .png-footer {
+      position: relative;
+      display: block;
+      width: 100vw;
+      margin-top: 36px;
+      margin-left: calc(50% - 50vw);
+      padding: 0;
+      border: 0;
+    }
+    .png-footer img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .png-footer-links {
+      position: absolute;
+      top: 25%;
+      left: 34.06%;
+      display: grid;
+      width: 31.77%;
+      height: 22%;
+      grid-template-columns: 59fr 53fr 51fr 63fr 76fr 65fr 74fr 78fr;
+    }
+    .png-footer-links a {
+      display: block;
+      border-radius: 2px;
+    }
+    .png-footer-links a:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+    }
 
     @media (max-width: 760px) {
       .header-inner { min-height: 68px; }
@@ -380,13 +402,12 @@
       .site-nav.is-open { display: grid; }
       .site-nav a { padding: 12px 0; border-bottom: 0; font-size: 13px; }
       .site-nav .nav-social { display: grid; grid-template-columns: max-content; gap: 0; padding: 0; }
-      .site-nav .nav-social a { display: inline-flex; white-space: nowrap; }
+      .site-nav .nav-social a { display: inline-flex; }
       .tutorial-hero { min-height: auto; padding-block: 68px 82px; }
       .section-heading { align-items: start; flex-direction: column; }
       .section-intro { max-width: 520px; }
       .future-grid { grid-template-columns: 1fr; }
       .tutorial-grid { grid-template-columns: 1fr; gap: 30px; }
-      .tutorial-visual { min-height: 0; }
       .ai-skills-grid { grid-template-columns: 1fr; }
       .ai-skill summary { min-height: 62px; }
     }
@@ -394,7 +415,6 @@
       body { font-size: 14px; }
       h1 { font-size: clamp(52px, 16vw, 78px); }
       .tutorial-hero { padding-block: 56px 66px; }
-      .footer-links { gap: 12px 18px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
@@ -634,21 +654,18 @@
 
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../index.html">Home</a>
-        <a href="../index.html#work">Work</a>
-        <a href="../index.html#about">About</a>
-        <a href="#contact">Contact</a>
-        <a href="tutorials.html" aria-current="page">Tutorials</a>
-        <a href="#ai-skills">AI Skills</a>
-        <a href="https://github.com/Andywoo01/Astudio-profilo/" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.instagram.com/andyuiuxdesign01/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.pinterest.com/Andyuiuxdesign/" target="_blank" rel="noopener noreferrer">Pinterest</a>
-      </nav>
-      <p class="copyright">andyuiuxdesign©2018-2026 All Rights Reserved</p>
-    </div>
+  <footer class="png-footer">
+    <img src="../footer.png" width="1920" height="160" alt="Footer showing Home, Work, About, Contact, Tutorials, GitHub, Instagram, Pinterest, and copyright 2018 to 2026.">
+    <nav class="png-footer-links" aria-label="Footer navigation">
+      <a href="../index.html" aria-label="Home"></a>
+      <a href="../index.html#work" aria-label="Work"></a>
+      <a href="../index.html#about" aria-label="About"></a>
+      <a href="../index.html#contact" aria-label="Contact"></a>
+      <a href="tutorials.html" aria-current="page" aria-label="Tutorials"></a>
+      <a href="https://github.com/Andywoo01/Astudio-profilo/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"></a>
+      <a href="https://www.instagram.com/andyuiuxdesign01/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"></a>
+      <a href="https://www.pinterest.com/Andyuiuxdesign/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"></a>
+    </nav>
   </footer>
 
   <script>
