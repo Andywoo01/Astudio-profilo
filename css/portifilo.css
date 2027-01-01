@@ -1294,3 +1294,115 @@ footer.png-footer {
         animation-iteration-count: 1 !important;
     }
 }
+
+.contact-page header {
+    position: relative;
+}
+
+.contact-page main {
+    padding: 0 20px;
+}
+
+.contact-page .contact-form-section {
+    width: min(100%, 390px);
+    max-width: 390px;
+    padding: clamp(18px, 3vw, 40px) 0 56px;
+    text-align: center;
+}
+
+.contact-page .contact-page-kicker {
+    margin: 0 0 6px;
+    color: #666;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.contact-page .contact-form-section > h2 {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto 14px;
+    font-family: Roboto, sans-serif;
+    font-size: clamp(42px, 8.1vw, 56px);
+    font-weight: 400;
+    line-height: 1.02;
+    letter-spacing: -0.055em;
+    text-align: center;
+}
+
+.contact-page .contact-page-description {
+    width: 100%;
+    max-width: 270px;
+    margin: 0 auto 12px;
+    color: #666;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.contact-page .contact-form {
+    display: grid;
+    width: 100%;
+    max-width: 390px;
+    gap: 10px;
+}
+
+.contact-page .contact-form .field {
+    display: grid;
+    gap: 6px;
+}
+
+.contact-page .contact-form .field label {
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.contact-page .contact-form input,
+.contact-page .contact-form textarea {
+    width: 100%;
+    height: 35px;
+    min-height: 35px;
+    padding: 6px 10px;
+    border: 1px solid #c9c9c5;
+    border-radius: 0;
+    background: #fff;
+    color: #111;
+    font-family: inherit;
+    font-size: 12px;
+    line-height: normal;
+}
+
+.contact-page .contact-form textarea {
+    height: 100px;
+    min-height: 100px;
+    resize: vertical;
+}
+
+.contact-page .contact-form-actions {
+    display: flex;
+    gap: 9px;
+}
+
+.contact-page .contact-form button {
+    width: auto;
+    min-height: 36px;
+    padding: 8px 14px;
+    border: 1px solid #000;
+    border-radius: 0;
+    background: #fff;
+    color: #000;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.contact-page .contact-form button[type="submit"] {
+    background: #000;
+    color: #fff;
+}
+
+.contact-page .contact-form button[type="submit"]:hover {
+    background: #3f3f3f;
+}

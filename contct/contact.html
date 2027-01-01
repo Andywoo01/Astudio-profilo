@@ -13,7 +13,7 @@
     <link rel="stylesheet" type="text/css" href="../css/portifilo.css">
     <script src="../javascript/astudio.js"></script>
 </head>
-<body>
+<body class="contact-page">
     <header>
         <h1 class="brand-wordmark">
             <a href="../index.html" aria-label="Andy Woo, home">
@@ -35,35 +35,33 @@
         </nav>
     </header>
     <main>
-    <section class="contact-form-section">
-        <h2>Feel free to contact me</h2>
-        <p>I will respond to you no later than two days.</p>
+    <section class="contact-form-section" aria-labelledby="contact-title">
+        <p class="contact-page-kicker">Have a good one in mind?</p>
+        <h2 id="contact-title">Let’s make something meaningful.</h2>
+        <p class="contact-page-description">Have a project, a question, or just want to say hello? Send me a note—I’d be glad to hear from you.</p>
         <form class="contact-form" action="https://formspree.io/f/mwprbjgp" method="POST">
-            <label>
-                Firstname:
-                <input type="text" name="firstname" autocomplete="given-name" required>
-            </label>
-            <label>
-                Lastname:
-                <input type="text" name="lastname" autocomplete="family-name" required>
-            </label>
-            <label>
-                Email:
-                <input type="email" name="email" autocomplete="email" required>
-            </label>
-            <label>
-                Message:
-                <textarea name="message" rows="5" required></textarea>
-            </label>
-            <div class="form-buttons">
-                <button type="submit">Send</button>
+            <div class="field">
+                <label for="first-name">First name</label>
+                <input id="first-name" type="text" name="firstname" autocomplete="given-name" required>
+            </div>
+            <div class="field">
+                <label for="last-name">Last name</label>
+                <input id="last-name" type="text" name="lastname" autocomplete="family-name" required>
+            </div>
+            <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <div class="contact-form-actions">
+                <button type="submit">Send message</button>
                 <button type="reset">Reset</button>
             </div>
         </form>
     </section>
-    <div class="back-button-container">
-        <a class="back-button" href="../index.html">Back</a>
-    </div>
     </main>
     <footer class="site-footer">
         <div class="footer-links">

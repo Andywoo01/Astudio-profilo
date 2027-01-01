@@ -7,7 +7,7 @@ Use this template to plan or recreate the contact section from the portfolio HTM
 - **Page title:** `[Your site name] | Contact`
 - **Page description:** `[Short description of how visitors can contact you]`
 - **Author:** `[Your name]`
-- **Primary response time:** `I will respond to you no later than [timeframe].`
+- **Intro:** `Have a project, a question, or just want to say hello? Send me a note—I’d be glad to hear from you.`
 
 ## Navigation
 
@@ -25,9 +25,11 @@ Use this template to plan or recreate the contact section from the portfolio HTM
 
 ### Heading
 
-## Feel free to contact me
+## Let’s make something meaningful.
 
-`[Optional supporting sentence about when the visitor can expect a reply.]`
+**Kicker:** `Have a good one in mind?`
+
+`Have a project, a question, or just want to say hello? Send me a note—I’d be glad to hear from you.`
 
 ### Contact form
 
@@ -37,13 +39,13 @@ Use this template to plan or recreate the contact section from the portfolio HTM
 
 #### Fields
 
-1. **Firstname**
+1. **First name**
    - Input type: `text`
    - Field name: `firstname`
    - Autocomplete: `given-name`
    - Required: Yes
 
-2. **Lastname**
+2. **Last name**
    - Input type: `text`
    - Field name: `lastname`
    - Autocomplete: `family-name`
@@ -63,7 +65,7 @@ Use this template to plan or recreate the contact section from the portfolio HTM
 
 #### Actions
 
-- **Send** — submits the form.
+- **Send message** — submits the form.
 - **Reset** — clears all fields.
 
 ## Footer

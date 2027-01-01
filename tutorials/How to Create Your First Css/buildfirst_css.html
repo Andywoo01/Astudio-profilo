@@ -13,6 +13,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="../../logo/Andy-uiux-favicon-180.png?v=2">
     <link rel="stylesheet" type="text/css" href="../../css/portifilo.css">
     <link rel="stylesheet" type="text/css" href="../../css/custom-domain.css">
+    <link rel="stylesheet" href="../../css/quicksnap-contact.css">
     <script src="../../javascript/astudio.js" defer></script>
 </head>
 <body>
@@ -92,24 +93,29 @@ p {
           <p>Try changing the colors, font, or spacing and refresh the browser to see what changes. When you are ready to put the site online, continue with <a href="../Github%20Hosting%20for%20web%203/github-hosting-for-web3.rebuilt.html">the GitHub Pages hosting tutorial</a> and <a href="../Google%20Domain%20Hosting/custom-domain.html">the custom domain tutorial</a>.</p>
         </article>
 
-      <section class="contact-form-section" aria-labelledby="contact-heading">
-        <h2 id="contact-heading">Feel free to contact me</h2>
-        <p>I will respond to you no later than two days.</p>
-        <form class="contact-form" action="https://formspree.io/f/mwprbjgp" method="POST">
-          <label for="firstname">Firstname:</label>
-          <input id="firstname" type="text" name="firstname" autocomplete="given-name" required>
-
-          <label for="lastname">Lastname:</label>
-          <input id="lastname" type="text" name="lastname" autocomplete="family-name" required>
-
-          <label for="email">Email:</label>
-          <input id="email" type="email" name="email" autocomplete="email" required>
-
-          <label for="message">Message:</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-
-          <div class="form-buttons">
-            <button type="submit">Send</button>
+      <section class="contact-form-section quicksnap-contact" aria-labelledby="contact-heading">
+        <p class="quicksnap-contact__kicker">Have a good one in mind?</p>
+        <h2 id="contact-heading">Let’s make something meaningful.</h2>
+        <p class="quicksnap-contact__description">Have a project, a question, or just to say hello? Send me a note—I’d be glad to hear from you.</p>
+        <form class="contact-form quicksnap-contact-form" action="https://formspree.io/f/mwprbjgp" method="POST">
+          <div class="quicksnap-contact-field">
+            <label for="firstname">First name</label>
+            <input id="firstname" type="text" name="firstname" autocomplete="given-name" required>
+          </div>
+          <div class="quicksnap-contact-field">
+            <label for="lastname">Last name</label>
+            <input id="lastname" type="text" name="lastname" autocomplete="family-name" required>
+          </div>
+          <div class="quicksnap-contact-field">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="quicksnap-contact-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <div class="quicksnap-contact-actions">
+            <button type="submit">Send message</button>
             <button type="reset">Reset</button>
           </div>
         </form>
